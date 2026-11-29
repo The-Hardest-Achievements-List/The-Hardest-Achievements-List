@@ -64,26 +64,6 @@
     ]
   },
   {
-    "name": "Acheron (zeyker) 24-86%",
-    "player": "zeyker",
-    "levelID": 151105863,
-    "date": "2026-10-24",
-    "length": 39,
-    "version": 2.2,
-    "submitter": "Exiled_Shade",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://x.com/gdzeyker/status/2113793943234019492",
-    "showcaseVideo": null,
-    "thumbnail": "https://levelthumbs.prevter.me/thumbnail/73667628",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
     "name": "Acheron (zeyker) 8 deaths, 99.85% accuracy",
     "player": "zeyker",
     "levelID": 151105863,
@@ -94,6 +74,26 @@
     "estimateLower": null,
     "estimateUpper": null,
     "video": "https://x.com/gdzeyker/status/2126841153802956994",
+    "showcaseVideo": null,
+    "thumbnail": "https://levelthumbs.prevter.me/thumbnail/73667628",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Acheron (zeyker) 24-86%",
+    "player": "zeyker",
+    "levelID": 151105863,
+    "date": "2026-10-24",
+    "length": 39,
+    "version": 2.2,
+    "submitter": "Exiled_Shade",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/gdzeyker/status/2113793943234019492",
     "showcaseVideo": null,
     "thumbnail": "https://levelthumbs.prevter.me/thumbnail/73667628",
     "duplicateOf": null,
@@ -123,28 +123,6 @@
       "Progress",
       "Rated",
       "Speedhack"
-    ]
-  },
-  {
-    "name": "Aeternus 120hz Mobile 33-61% 14 deaths, 96.94% accuracy",
-    "player": "vowtz",
-    "levelID": 102647436,
-    "date": "2026-08-26",
-    "length": 20,
-    "version": 2.2,
-    "submitter": "fwoggy",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/K2pASQ0b050",
-    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Low Hertz",
-      "Noclip",
-      "Mobile"
     ]
   },
   {
@@ -329,23 +307,25 @@
     ]
   },
   {
-    "name": "Angelicide 46%",
-    "player": "Druki",
-    "levelID": 120478542,
-    "date": "2026-11-23",
-    "length": 43,
+    "name": "Aeternus 120hz Mobile 33-61% 14 deaths, 96.94% accuracy",
+    "player": "vowtz",
+    "levelID": 102647436,
+    "date": "2026-08-26",
+    "length": 20,
     "version": 2.2,
-    "submitter": "anaphflora",
+    "submitter": "fwoggy",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/hOJX8N4jQds",
-    "showcaseVideo": "https://youtu.be/czV24THGlA4",
+    "video": "https://youtu.be/K2pASQ0b050",
+    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
     "thumbnail": null,
-    "duplicateOf": "Angelicide 41%",
+    "duplicateOf": null,
     "notes": null,
     "tags": [
       "Level",
-      "Progress"
+      "Low Hertz",
+      "Noclip",
+      "Mobile"
     ]
   },
   {
@@ -362,6 +342,26 @@
     "showcaseVideo": "https://youtu.be/czV24THGlA4",
     "thumbnail": null,
     "duplicateOf": "Angelicide (May 2026) 10-48%",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Angelicide 46%",
+    "player": "Druki",
+    "levelID": 120478542,
+    "date": "2026-11-23",
+    "length": 43,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/hOJX8N4jQds",
+    "showcaseVideo": "https://youtu.be/czV24THGlA4",
+    "thumbnail": null,
+    "duplicateOf": "Angelicide 41%",
     "notes": null,
     "tags": [
       "Level",
@@ -1222,7 +1222,27 @@
     ]
   },
   {
-    "name": "Despair Code 14-29 x2, 14-33 in a row",
+    "name": "Despair Code 8 deaths, 99.59% accuracy",
+    "player": "Infinny",
+    "levelID": null,
+    "date": "2026-11-21",
+    "length": 23,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/p9nBeLma33g",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Noclip"
+    ]
+  },
+  {
+    "name": "Despair Code 14-29% x2, 14-33% in a row",
     "player": "Infinny",
     "levelID": null,
     "date": "2026-09-05",
@@ -1299,26 +1319,6 @@
     "tags": [
       "Challenge",
       "Progress"
-    ]
-  },
-  {
-    "name": "Despair Code 8 deaths, 99.59% accuracy",
-    "player": "Infinny",
-    "levelID": null,
-    "date": "2026-11-21",
-    "length": 23,
-    "version": 2.2,
-    "submitter": "fwoggy",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/p9nBeLma33g",
-    "showcaseVideo": null,
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Challenge",
-      "Noclip"
     ]
   },
   {
@@ -1531,26 +1531,6 @@
     ]
   },
   {
-    "name": "Escalator 23-100%",
-    "player": "teraaa",
-    "levelID": null,
-    "date": "2026-10-29",
-    "length": 71,
-    "version": 2.2,
-    "submitter": "anaphflora",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/E4qgNtl51jc",
-    "showcaseVideo": "https://youtu.be/M5L-jkN8YoI",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/62179da1e4dc4242673f84c10ed37922b0379a20/images/thumbnails/Escalator.png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
     "name": "Escalator 6 deaths, 99.79% accuracy",
     "player": "teraaa",
     "levelID": null,
@@ -1568,6 +1548,26 @@
     "tags": [
       "Level",
       "Noclip"
+    ]
+  },
+  {
+    "name": "Escalator 23-100%",
+    "player": "teraaa",
+    "levelID": null,
+    "date": "2026-10-29",
+    "length": 71,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/E4qgNtl51jc",
+    "showcaseVideo": "https://youtu.be/M5L-jkN8YoI",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/62179da1e4dc4242673f84c10ed37922b0379a20/images/thumbnails/Escalator.png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
@@ -2596,16 +2596,16 @@
     ]
   },
   {
-    "name": "KOCMOC 120hz Mobile 40-100%",
+    "name": "KOCMOC 120hz Mobile 6-83%",
     "player": "Tuhupolko",
     "levelID": 87665224,
-    "date": "2026-11-23",
-    "length": 52,
+    "date": "2026-11-20",
+    "length": 57,
     "version": 2.2,
-    "submitter": "anaphflora",
+    "submitter": "SupremeSDB",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/PnQvgvAdyVA?t=77",
+    "video": "https://youtu.be/FB0v27DEnrg",
     "showcaseVideo": "https://youtu.be/ulaXL0SdzZk",
     "thumbnail": null,
     "duplicateOf": null,
@@ -2619,16 +2619,16 @@
     ]
   },
   {
-    "name": "KOCMOC 120hz Mobile 6-83%",
+    "name": "KOCMOC 120hz Mobile 40-100%",
     "player": "Tuhupolko",
     "levelID": 87665224,
-    "date": "2026-11-20",
-    "length": 57,
+    "date": "2026-11-23",
+    "length": 52,
     "version": 2.2,
-    "submitter": "SupremeSDB",
+    "submitter": "anaphflora",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/FB0v27DEnrg",
+    "video": "https://youtu.be/PnQvgvAdyVA?t=77",
     "showcaseVideo": "https://youtu.be/ulaXL0SdzZk",
     "thumbnail": null,
     "duplicateOf": null,
@@ -3011,16 +3011,16 @@
     ]
   },
   {
-    "name": "Oblivion 120hz Mobile 84%",
+    "name": "Oblivion 90hz Mobile 82%",
     "player": "Ryber",
     "levelID": 71025973,
-    "date": "2026-10-13",
-    "length": 60,
+    "date": "2026-08-02",
+    "length": 59,
     "version": 2.2,
     "submitter": "anaphflora",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/6EIoPvelpGo",
+    "video": "https://youtu.be/i6wKq7h6tnM",
     "showcaseVideo": "https://youtu.be/ErP1x5pkYfw",
     "thumbnail": null,
     "duplicateOf": null,
@@ -3034,16 +3034,16 @@
     ]
   },
   {
-    "name": "Oblivion 90hz Mobile 82%",
+    "name": "Oblivion 120hz Mobile 84%",
     "player": "Ryber",
     "levelID": 71025973,
-    "date": "2026-08-02",
-    "length": 59,
+    "date": "2026-10-13",
+    "length": 60,
     "version": 2.2,
     "submitter": "anaphflora",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/i6wKq7h6tnM",
+    "video": "https://youtu.be/6EIoPvelpGo",
     "showcaseVideo": "https://youtu.be/ErP1x5pkYfw",
     "thumbnail": null,
     "duplicateOf": null,
@@ -3361,26 +3361,6 @@
     ]
   },
   {
-    "name": "S33K H3LP 54%",
-    "player": "Ellie",
-    "levelID": 114717858,
-    "date": "2026-10-23",
-    "length": 19,
-    "version": 2.2,
-    "submitter": "Ellie",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/DtHOJSsABuk",
-    "showcaseVideo": "https://youtu.be/2ZZ6Bj_ei_s",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
     "name": "S33K H3LP 6 deaths, 99.83% accuracy",
     "player": "Ellie",
     "levelID": 114717858,
@@ -3398,6 +3378,26 @@
     "tags": [
       "Level",
       "Noclip"
+    ]
+  },
+  {
+    "name": "S33K H3LP 54%",
+    "player": "Ellie",
+    "levelID": 114717858,
+    "date": "2026-10-23",
+    "length": 19,
+    "version": 2.2,
+    "submitter": "Ellie",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/DtHOJSsABuk",
+    "showcaseVideo": "https://youtu.be/2ZZ6Bj_ei_s",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
@@ -3527,6 +3527,29 @@
     ]
   },
   {
+    "name": "Sakupen Circles 37-100%, Slaughterhouse 25-75% in a row",
+    "player": "Juls",
+    "levelID": null,
+    "date": "2026-10-03",
+    "length": 53,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/5eTh4sVPRMM?t=4143",
+    "showcaseVideo": null,
+    "thumbnail": [
+      "https://levelthumbs.prevter.me/thumbnail/76962930",
+      "https://levelthumbs.prevter.me/thumbnail/27690100"
+    ],
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Miscalleneous"
+    ]
+  },
+  {
     "name": "Sakupen circles (Old) 120hz Mobile 13 deaths, 99.32% accuracy",
     "player": "ROZE",
     "levelID": 10887708,
@@ -3638,29 +3661,6 @@
       "Progress",
       "Rated",
       "Mobile"
-    ]
-  },
-  {
-    "name": "Sakupen Circles 37-100%, Slaughterhouse 25-75% in a row",
-    "player": "Juls",
-    "levelID": null,
-    "date": "2026-10-03",
-    "length": 53,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/5eTh4sVPRMM?t=4143",
-    "showcaseVideo": null,
-    "thumbnail": [
-      "https://levelthumbs.prevter.me/thumbnail/76962930",
-      "https://levelthumbs.prevter.me/thumbnail/27690100"
-    ],
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Miscalleneous"
     ]
   },
   {
@@ -4313,28 +4313,6 @@
     ]
   },
   {
-    "name": "Slaughterhouse 120hz Mobile 82%",
-    "player": "vowtz",
-    "levelID": 27690100,
-    "date": "2026-11-14",
-    "length": 57,
-    "version": 2.2,
-    "submitter": "fwoggy",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/oDglqRbxpPc",
-    "showcaseVideo": "https://youtu.be/3zTp7cmsDXo",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Low Hertz",
-      "Progress",
-      "Mobile"
-    ]
-  },
-  {
     "name": "Slaughterhouse 120hz Mobile 49-100%",
     "player": "vowtz",
     "levelID": 27690100,
@@ -4354,6 +4332,28 @@
       "Low Hertz",
       "Progress",
       "Rated",
+      "Mobile"
+    ]
+  },
+  {
+    "name": "Slaughterhouse 120hz Mobile 82%",
+    "player": "vowtz",
+    "levelID": 27690100,
+    "date": "2026-11-14",
+    "length": 57,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/oDglqRbxpPc",
+    "showcaseVideo": "https://youtu.be/3zTp7cmsDXo",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Progress",
       "Mobile"
     ]
   },
@@ -4379,6 +4379,27 @@
     ]
   },
   {
+    "name": "Solar Flare 75%, 100% in a row",
+    "player": "fusion425",
+    "levelID": 90390075,
+    "date": "2026-11-20",
+    "length": 114,
+    "version": 2.2,
+    "submitter": "gregtang47",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/fusion42507/status/2123670042776592668",
+    "showcaseVideo": "https://youtu.be/V2UFysszlyI",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Consistency",
+      "Rated"
+    ]
+  },
+  {
     "name": "Solar Flare 120hz Mobile 79%",
     "player": "Just_Coal",
     "levelID": 90390075,
@@ -4399,27 +4420,6 @@
       "Progress",
       "Rated",
       "Mobile"
-    ]
-  },
-  {
-    "name": "Solar Flare 75%, 100% in a row",
-    "player": "fusion425",
-    "levelID": 90390075,
-    "date": "2026-11-20",
-    "length": 114,
-    "version": 2.2,
-    "submitter": "gregtang47",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://x.com/fusion42507/status/2123670042776592668",
-    "showcaseVideo": "https://youtu.be/V2UFysszlyI",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Consistency",
-      "Rated"
     ]
   },
   {
