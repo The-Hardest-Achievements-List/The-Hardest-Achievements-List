@@ -42,6 +42,28 @@
     ]
   },
   {
+    "name": "Abyss of Darkness 1.25x 52-100% 4 deaths, 99.75% accuracy",
+    "player": "HiImLfz",
+    "levelID": 49896559,
+    "date": "2026-11-22",
+    "length": 46,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/HiImLfz/status/2124510988896702738",
+    "showcaseVideo": "https://youtu.be/A7i2m-yL-mA",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Rated",
+      "Noclip",
+      "Speedhack"
+    ]
+  },
+  {
     "name": "Acheron (zeyker) 24-86%",
     "player": "zeyker",
     "levelID": 151105863,
@@ -52,6 +74,26 @@
     "estimateLower": null,
     "estimateUpper": null,
     "video": "https://x.com/gdzeyker/status/2113793943234019492",
+    "showcaseVideo": null,
+    "thumbnail": "https://levelthumbs.prevter.me/thumbnail/73667628",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Acheron (zeyker) 8 deaths, 99.85% accuracy",
+    "player": "zeyker",
+    "levelID": 151105863,
+    "date": "2026-11-28",
+    "length": 70,
+    "version": 2.2,
+    "submitter": "zSayorii",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/gdzeyker/status/2126841153802956994",
     "showcaseVideo": null,
     "thumbnail": "https://levelthumbs.prevter.me/thumbnail/73667628",
     "duplicateOf": null,
@@ -85,7 +127,7 @@
   },
   {
     "name": "Aeternus 120hz Mobile 33-61% 14 deaths, 96.94% accuracy",
-    "player": "-",
+    "player": "vowtz",
     "levelID": 102647436,
     "date": "2026-08-26",
     "length": 20,
@@ -106,40 +148,20 @@
     ]
   },
   {
-    "name": "Aeternus 16-28%",
-    "player": "aden",
+    "name": "Aeternus 16-31%",
+    "player": "andro",
     "levelID": 102647436,
-    "date": "2026-08-24",
-    "length": 9,
+    "date": "2026-11-27",
+    "length": 10,
     "version": 2.2,
-    "submitter": "fwoggy",
+    "submitter": "SupremeSDB",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/oISb1IaZUvQ",
+    "video": "https://youtu.be/-Ru-_sLDTbs",
     "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Aeternus 19-100% 33 deaths, 99.01% accuracy",
-    "player": "aden",
-    "levelID": 102647436,
-    "date": "2026-05-20",
-    "length": 62,
-    "version": 2.2,
-    "submitter": "aden",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/LfS5zXcjeA4",
-    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": "Including 75-92% deathless",
     "tags": [
       "Level",
       "Progress"
@@ -166,6 +188,26 @@
     ]
   },
   {
+    "name": "Aeternus 34% 2 deaths, 99.63% accuracy",
+    "player": "andro",
+    "levelID": 102647436,
+    "date": "2026-11-27",
+    "length": 26,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/EmK4s7OPrQkQ",
+    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Noclip"
+    ]
+  },
+  {
     "name": "Aeternus 41% 4 deaths, 99.89% accuracy",
     "player": "Chill Guy",
     "levelID": 102647436,
@@ -186,16 +228,16 @@
     ]
   },
   {
-    "name": "Aeternus 46 deaths, 98.46% accuracy",
+    "name": "Aeternus 42 deaths, 99.07% accuracy",
     "player": "Chill Guy",
     "levelID": 102647436,
-    "date": "2026-09-23",
+    "date": "2026-11-15",
     "length": 74,
     "version": 2.2,
-    "submitter": "fwoggy",
+    "submitter": "Silkizinho",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/XMQmWCfl7yA",
+    "video": "https://youtu.be/xfaX9xz8Bk4",
     "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
     "thumbnail": null,
     "duplicateOf": null,
@@ -205,7 +247,27 @@
       "Noclip"
     ]
   },
-   {
+  {
+    "name": "Aeternus 35 deaths, 98.68% accuracy",
+    "player": "Chill Guy",
+    "levelID": 102647436,
+    "date": "2026-11-06",
+    "length": 74,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/scrHMlMMDnQ",
+    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Noclip"
+    ]
+  },
+  {
     "name": "Aeternus 51-92% 2 deaths, 99.% accuracy",
     "player": "Bacon",
     "levelID": 102647436,
@@ -223,7 +285,67 @@
     "tags": [
       "Level",
       "Progress",
-      "Tentative"
+      "Noclip"
+    ]
+  },
+  {
+    "name": "Aeternus 56-78%",
+    "player": "andro",
+    "levelID": 102647436,
+    "date": "2026-11-27",
+    "length": 16,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/6zd9IqG6Z5Y",
+    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Aeternus 60% 18 deaths, 99.17% accuracy",
+    "player": "andro",
+    "levelID": 102647436,
+    "date": "2026-11-27",
+    "length": 44,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/Mxs8AHZHqck",
+    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Noclip"
+    ]
+  },
+  {
+    "name": "Angelicide 46%",
+    "player": "Druki",
+    "levelID": 120478542,
+    "date": "2026-11-23",
+    "length": 43,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/hOJX8N4jQds",
+    "showcaseVideo": "https://youtu.be/czV24THGlA4",
+    "thumbnail": null,
+    "duplicateOf": "Angelicide 41%",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
@@ -279,6 +401,66 @@
     "video": "https://youtu.be/u8sxxfDe9e0",
     "showcaseVideo": null,
     "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Aquamarine (The Purgatory, Old, ROZE) 52%",
+    "player": "ROZE",
+    "levelID": null,
+    "date": "2026-11-07",
+    "length": 36,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/khmQEQQ8cFo",
+    "showcaseVideo": "https://youtu.be/SBBwiLDuovc",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/1f43a030d5fc45d826bcd4e8b962a65ab7c872e6/images/thumbnails/Aquamarine%20(The%20Purgatory%2C%20Old).png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Aquamarine (The Purgatory) 45-100%",
+    "player": "Bacon",
+    "levelID": null,
+    "date": "2026-11-27",
+    "length": 33,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/TUwE0aFudbQ?t=1011",
+    "showcaseVideo": "https://youtu.be/SBBwiLDuovc",
+    "thumbnail": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/Aquamarine%20(The%20Purgatory).png?raw=true",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Aquamarine (The Purgatory) 61%",
+    "player": "Bacon",
+    "levelID": null,
+    "date": "2026-11-28",
+    "length": 40,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/HLqpEKUj5bQ?t=5318",
+    "showcaseVideo": "https://youtu.be/SBBwiLDuovc",
+    "thumbnail": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/Aquamarine%20(The%20Purgatory).png?raw=true",
     "duplicateOf": null,
     "notes": null,
     "tags": [
@@ -370,23 +552,23 @@
     ]
   },
   {
-    "name": "Azure Flare (2024) 12-25%",
+    "name": "Azure Flare (2024) 12-35%",
     "player": "blooklength",
     "levelID": 112752025,
-    "date": "2026-11-03",
-    "length": 8,
+    "date": "2026-11-12",
+    "length": 9,
     "version": 2.2,
     "submitter": "blooklength",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/4w5G284fanM?t=3",
+    "video": "https://youtu.be/KOJaU2aTV7U?t=20",
     "showcaseVideo": "https://youtu.be/S3Q00qXxBJc",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
     "tags": [
       "Level",
-      "Noclip"
+      "Progress"
     ]
   },
   {
@@ -427,6 +609,106 @@
     "tags": [
       "Level",
       "Noclip"
+    ]
+  },
+  {
+    "name": "Azure Flare (2024) 21-46% 2 deaths",
+    "player": "blooklength",
+    "levelID": 112752025,
+    "date": "2026-11-01",
+    "length": 13,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/blooklength/status/2116998741823557928",
+    "showcaseVideo": "https://youtu.be/S3Q00qXxBJc",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Azure Flare (2024) 25-42%, (25-27%, 25-28%), 25-42% in a row",
+    "player": "blooklength",
+    "levelID": 112752025,
+    "date": "2026-11-07",
+    "length": 18,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/ayUhSnRhN7I?t=15",
+    "showcaseVideo": "https://youtu.be/S3Q00qXxBJc",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Consistency"
+    ]
+  },
+  {
+    "name": "Azure Flare (2024) 35-65% 1 death",
+    "player": "blooklength",
+    "levelID": 112752025,
+    "date": "2026-11-10",
+    "length": 15,
+    "version": 2.2,
+    "submitter": "blooklength",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/blooklength/status/2120057729205367253",
+    "showcaseVideo": "https://youtu.be/S3Q00qXxBJc",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Noclip"
+    ]
+  },
+  {
+    "name": "Azure Flare (2024) 46-625",
+    "player": "blooklength",
+    "levelID": 112752025,
+    "date": "2026-11-12",
+    "length": 9,
+    "version": 2.2,
+    "submitter": "blooklength",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/KOJaU2aTV7U?t=38",
+    "showcaseVideo": "https://youtu.be/S3Q00qXxBJc",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Azure Flare (2024) 58-76%",
+    "player": "blooklength",
+    "levelID": 123782119,
+    "date": "2026-11-10",
+    "length": 9,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/blooklength/status/2120088720309137866",
+    "showcaseVideo": "https://youtu.be/S3Q00qXxBJc",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
@@ -531,16 +813,16 @@
     ]
   },
   {
-    "name": "BloodEngine 38-76%",
+    "name": "BloodEngine 17-60%",
     "player": "Karma",
     "levelID": null,
-    "date": "2026-07-28",
-    "length": 37,
+    "date": "2026-11-27",
+    "length": 38,
     "version": 2.2,
-    "submitter": "anaphflora",
+    "submitter": "SupremeSDB",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/0xQ6Ek8Ew8g",
+    "video": "https://youtu.be/QetnAutKV2M",
     "showcaseVideo": null,
     "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/e91fb0e670d84266662e06cab4255c9720f2f57e/images/thumbnails/BloodEngine.png",
     "duplicateOf": null,
@@ -568,6 +850,50 @@
     "tags": [
       "Level",
       "Progress"
+    ]
+  },
+  {
+    "name": "Bloodlust 60hz Mobile 36-100%",
+    "player": "eth3rnall",
+    "levelID": 42584142,
+    "date": "2026-10-13",
+    "length": 126,
+    "version": 2.2,
+    "submitter": "Silkizinho",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/hPave5k4bH4",
+    "showcaseVideo": "https://youtu.be/MOwbyyWb9Xg",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Rated",
+      "Mobile"
+    ]
+  },
+  {
+    "name": "Bloodlust 60hz Mobile 69%",
+    "player": "eth3rnall",
+    "levelID": 42584142,
+    "date": "2026-11-26",
+    "length": 126,
+    "version": 2.2,
+    "submitter": "Silkizinho",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/hPave5k4bH4",
+    "showcaseVideo": "https://youtu.be/MOwbyyWb9Xg",
+    "thumbnail": null,
+    "duplicateOf": "Bloodlust 60hz Mobile 63%",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Rated",
+      "Mobile"
     ]
   },
   {
@@ -755,16 +1081,16 @@
     ]
   },
   {
-    "name": "CorroZ 56%",
-    "player": "NucDev",
+    "name": "CorroZ 57%",
+    "player": "Ellie",
     "levelID": 86191664,
-    "date": "2026-10-24",
+    "date": "2026-11-24",
     "length": 17,
     "version": 2.2,
-    "submitter": "TYATYAPKA",
+    "submitter": "lunetell",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/WdJrOaeJogs",
+    "video": "https://youtu.be/GpLD2CeOsZA",
     "showcaseVideo": "https://youtu.be/621lY0seDOQ",
     "thumbnail": null,
     "duplicateOf": "CorroZ 47%",
@@ -852,6 +1178,26 @@
     "tags": [
       "Level",
       "Progress"
+    ]
+  },
+  {
+    "name": "Death Corridor (Old) 46-53% 2 deaths, 98.38% accuracy",
+    "player": "Emp",
+    "levelID": 10314379,
+    "date": "2026-11-07",
+    "length": 8,
+    "version": 2.2,
+    "submitter": "Emp",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/c3P79aWzAWk",
+    "showcaseVideo": "https://youtu.be/9EVsVfXgCfo",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Noclip"
     ]
   },
   {
@@ -956,6 +1302,26 @@
     ]
   },
   {
+    "name": "Despair Code 8 deaths, 99.59% accuracy",
+    "player": "Infinny",
+    "levelID": null,
+    "date": "2026-11-21",
+    "length": 23,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/p9nBeLma33g",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Noclip"
+    ]
+  },
+  {
     "name": "DIABLO FATE Z (Old) 36-100%",
     "player": "Hipo",
     "levelID": null,
@@ -976,16 +1342,36 @@
     ]
   },
   {
-    "name": "Diffraction 81%",
-    "player": "Gamingbyte",
+    "name": "DIEbtch 72%",
+    "player": "TOWAGD",
     "levelID": null,
-    "date": "2026-10-23",
-    "length": 74,
+    "date": "2026-11-24",
+    "length": 66,
     "version": 2.2,
     "submitter": "anaphflora",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/r7vPS-k4Ud0",
+    "video": "https://youtu.be/Lg4O_m0RBIM",
+    "showcaseVideo": "https://youtu.be/CLnOrbSL6Pg",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/1b0d38cb86de58a2db91ed3df7126141c3cf01dd/images/thumbnails/DIEbtch.png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Diffraction 86%",
+    "player": "Gamingbyte",
+    "levelID": null,
+    "date": "2026-11-09",
+    "length": 78,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/sVWriOV_t8c",
     "showcaseVideo": "https://youtu.be/i_9FtYQuDwQ",
     "thumbnail": null,
     "duplicateOf": null,
@@ -1182,6 +1568,26 @@
     "tags": [
       "Level",
       "Noclip"
+    ]
+  },
+  {
+    "name": "Eternal Night 35-95%",
+    "player": "Al3xTT",
+    "levelID": 73011766,
+    "date": "2026-11-28",
+    "length": 55,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/6IMZkNKNdPQ",
+    "showcaseVideo": "https://youtu.be/zj6dKBpQZg8",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
@@ -1389,6 +1795,46 @@
     ]
   },
   {
+    "name": "FAIRY KNIFE HELL 26-63%",
+    "player": "Zachi",
+    "levelID": 111680151,
+    "date": "2026-11-24",
+    "length": 78,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/ihFaKMmLJFQ?t=68",
+    "showcaseVideo": "https://youtu.be/mD8bMlCV8Jc",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "FAIRY KNIFE HELL 36-70%",
+    "player": "Zachi",
+    "levelID": 111680151,
+    "date": "2026-11-05",
+    "length": 70,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/T6OzyymQ6fE",
+    "showcaseVideo": "https://youtu.be/mD8bMlCV8Jc",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "FAIRY KNIFE HELL 52-100%",
     "player": "Zachi",
     "levelID": 111680151,
@@ -1409,50 +1855,10 @@
     ]
   },
   {
-    "name": "Fiberglass 8-100%",
-    "player": "Duv",
-    "levelID": null,
-    "date": "2026-10-27",
-    "length": 58,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/_CU4a5iQcro",
-    "showcaseVideo": "https://youtu.be/SM5ukSRRhXg",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/00000fa3da8458e8a50167a81819adeba5568c44/images/thumbnails/FIBERGLASS.png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Fiberglass 97%",
-    "player": "Duv",
-    "levelID": null,
-    "date": "2026-10-24",
-    "length": 62,
-    "version": 2.2,
-    "submitter": "anaphflora",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/gULznJ3aiH8",
-    "showcaseVideo": "https://youtu.be/SM5ukSRRhXg",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/00000fa3da8458e8a50167a81819adeba5568c44/images/thumbnails/FIBERGLASS.png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Flashbang 22-96%",
+    "name": "Flashbang 17-97%",
     "player": "LordVadercraft",
     "levelID": null,
-    "date": "2026-09-12",
+    "date": "2026-11-25",
     "length": 115,
     "version": 2.2,
     "submitter": "fwoggy",
@@ -1473,12 +1879,12 @@
     "player": "LordVadercraft",
     "levelID": null,
     "date": "2026-10-25",
-    "length": 111,
+    "length": 125,
     "version": 2.2,
-    "submitter": "fwoggy",
+    "submitter": "zFexty",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/1WMbqAJiZ0c",
+    "video": "https://youtu.be/LVxd7ral5MY",
     "showcaseVideo": "https://youtu.be/2j9nLPyE2Tw",
     "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/main/images/thumbnails/Flashbang.png",
     "duplicateOf": null,
@@ -1547,6 +1953,26 @@
     ]
   },
   {
+    "name": "Ghostly nerpleS 37-64%",
+    "player": "cc478",
+    "levelID": 153106791,
+    "date": "2026-11-07",
+    "length": 11,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/himynameccbro/status/2118953577255518227",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "Goober Rage Stage 60hz Mobile",
     "player": "The5Sharks",
     "levelID": 130183035,
@@ -1609,6 +2035,46 @@
     ]
   },
   {
+    "name": "Hades 64-100%",
+    "player": "mariner",
+    "levelID": null,
+    "date": "2026-11-12",
+    "length": 25,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/yeXvqpn_K2o",
+    "showcaseVideo": "https://youtu.be/S7CeeEOeta4",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+   {
+    "name": "Hades 30-60%",
+    "player": "mariner",
+    "levelID": null,
+    "date": "2026-11-29",
+    "length": 21,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.twitch.tv/videos/2941585125?t=01h34m25s",
+    "showcaseVideo": "https://youtu.be/S7CeeEOeta4",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "Heliopolis (Ver. 1) 18%, 21%, 18% x2 in a row",
     "player": "garbag",
     "levelID": 148608820,
@@ -1649,6 +2115,26 @@
     ]
   },
   {
+    "name": "Heliopolis 38-100%",
+    "player": "Zoink",
+    "levelID": 136530685,
+    "date": "2026-11-24",
+    "length": 85,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/jJvXzSjR4yk?t=1730",
+    "showcaseVideo": "https://youtu.be/ccMJ30WY764",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "i n j u r y (Layout)",
     "player": "Cryostaz",
     "levelID": 113434338,
@@ -1666,6 +2152,107 @@
     "tags": [
       "Level",
       "Verified"
+    ]
+  },
+  {
+    "name": "i n j u r y 6-91%",
+    "player": "Doggie",
+    "levelID": null,
+    "date": "2026-11-28",
+    "length": 27,
+    "version": 2.2,
+    "submitter": "lunetell",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/QKNvUpVaeTM?t=5153",
+    "showcaseVideo": "https://youtu.be/OzCGe5a5DTY",
+    "thumbnail": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/i%20n%20j%20u%20r%20y.png?raw=true",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "i n j u r y 70%",
+    "player": "Doggie",
+    "levelID": null,
+    "date": "2026-11-23",
+    "length": 23,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/p_rwPLkL1nI",
+    "showcaseVideo": "https://youtu.be/OzCGe5a5DTY",
+    "thumbnail": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/i%20n%20j%20u%20r%20y.png?raw=true",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Indivine 60hz",
+    "player": "Cejelost",
+    "levelID": 112586799,
+    "date": "2026-11-15",
+    "length": 123,
+    "version": 2.2,
+    "submitter": "zSayorii",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/Hdo2Q080SBo",
+    "showcaseVideo": "https://youtu.be/YDVJVW-2wss",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Rated"
+    ]
+  },
+  {
+    "name": "Invisible Shukketsu 35%",
+    "player": "Amine_bnuuy",
+    "levelID": 152009767,
+    "date": "2026-10-20",
+    "length": 24,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/kUJTnvTN83I",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Invisible Shukketsu 37-89%",
+    "player": "Amine_bnuuy",
+    "levelID": 152009767,
+    "date": "2026-11-17",
+    "length": 32,
+    "version": 2.2,
+    "submitter": "lunetell",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/warfundermreow/status/2122807154423820745",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
@@ -1789,16 +2376,16 @@
     ]
   },
   {
-    "name": "unnerfed innards 60%",
+    "name": "unnerfed innards 72%",
     "player": "xarve",
     "levelID": null,
-    "date": "2026-10-16",
-    "length": 58,
+    "date": "2026-11-22",
+    "length": 66,
     "version": 2.2,
-    "submitter": "SupremeSDB",
+    "submitter": "lunetell",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/VA4V2FjenMo",
+    "video": "https://youtu.be/QCdCH4-uJRI",
     "showcaseVideo": null,
     "thumbnail": null,
     "duplicateOf": null,
@@ -1889,43 +2476,23 @@
     ]
   },
   {
-    "name": "IT MEANS EVERYTHING 14-100%",
+    "name": "IT MEANS EVERYTHING",
     "player": "Waltty",
     "levelID": 106165639,
-    "date": "2026-09-18",
-    "length": 59,
+    "date": "2026-11-13",
+    "length": 68,
     "version": 2.2,
-    "submitter": "SupremeSDB",
+    "submitter": "fwpggy",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/GiykgnJa6JQ",
-    "showcaseVideo": "https://youtu.be/9nSkkXZ628E",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "IT MEANS EVERYTHING 96%",
-    "player": "Waltty",
-    "levelID": 106165639,
-    "date": "2026-10-20",
-    "length": 66,
-    "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/XpBPEftY2BU",
+    "video": "https://youtu.be/_QV11PEwiIo",
     "showcaseVideo": "https://youtu.be/9nSkkXZ628E",
     "thumbnail": null,
     "duplicateOf": "IT MEANS EVERYTHING 61%",
     "notes": null,
     "tags": [
       "Level",
-      "Progress"
+      "Verified"
     ]
   },
   {
@@ -1949,7 +2516,27 @@
     ]
   },
   {
-    "name": "kill yourself",
+    "name": "KEROSENE 32%",
+    "player": "Waltty",
+    "levelID": 125624656,
+    "date": "2026-11-18",
+    "length": 14,
+    "version": 2.2,
+    "submitter": "Emp",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/kUvyua5im1s",
+    "showcaseVideo": "https://youtu.be/3EkncqsD4ds",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "kll yourself",
     "player": "hola",
     "levelID": 146339718,
     "date": "2026-08-04",
@@ -2009,16 +2596,62 @@
     ]
   },
   {
-    "name": "KOCMOC 120hz Mobile 14-87%",
+    "name": "KOCMOC 120hz Mobile 40-100%",
     "player": "Tuhupolko",
     "levelID": 87665224,
-    "date": "2026-08-06",
-    "length": 51,
+    "date": "2026-11-23",
+    "length": 52,
     "version": 2.2,
-    "submitter": "TYATYAPKA",
+    "submitter": "anaphflora",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/g65iEoSdSgQ",
+    "video": "https://youtu.be/PnQvgvAdyVA?t=77",
+    "showcaseVideo": "https://youtu.be/ulaXL0SdzZk",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Progress",
+      "Rated",
+      "Mobile"
+    ]
+  },
+  {
+    "name": "KOCMOC 120hz Mobile 6-83%",
+    "player": "Tuhupolko",
+    "levelID": 87665224,
+    "date": "2026-11-20",
+    "length": 57,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/FB0v27DEnrg",
+    "showcaseVideo": "https://youtu.be/ulaXL0SdzZk",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Progress",
+      "Rated",
+      "Mobile"
+    ]
+  },
+  {
+    "name": "KOCMOC 120hz Mobile 68%",
+    "player": "Tuhupolko",
+    "levelID": 87665224,
+    "date": "2026-11-27",
+    "length": 52,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/lMU6HTpkd3M",
     "showcaseVideo": "https://youtu.be/ulaXL0SdzZk",
     "thumbnail": null,
     "duplicateOf": null,
@@ -2054,9 +2687,9 @@
     ]
   },
   {
-    "name": "Labyrinth 13-100%",
+    "name": "Labyrinth (Unnerfed) 13-100%",
     "player": "GGonop",
-    "levelID": null,
+    "levelID": 153019208,
     "date": "2026-10-26",
     "length": 66,
     "version": 2.2,
@@ -2065,8 +2698,8 @@
     "estimateUpper": null,
     "video": "https://youtu.be/XBNo9eW-Tpg",
     "showcaseVideo": "https://youtu.be/PfPOih94r7c",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/main/images/thumbnails/Labyrinth.png",
-    "duplicateOf": [
+    "thumbnail": null,
+    "duplicateOf":[
       "Labyrinth 29-73%",
       "Labyrinth 44-100%"
     ],
@@ -2077,9 +2710,9 @@
     ]
   },
   {
-    "name": "Labyrinth 68%",
+    "name": "Labyrinth (Unnerfed) 68%",
     "player": "GGonop",
-    "levelID": null,
+    "levelID": 153019208,
     "date": "2026-05-08",
     "length": 54,
     "version": 2.2,
@@ -2088,12 +2721,32 @@
     "estimateUpper": null,
     "video": "https://youtu.be/bvU88Sm5Naw",
     "showcaseVideo": "https://youtu.be/PfPOih94r7c",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/main/images/thumbnails/Labyrinth.png",
+    "thumbnail": null,
     "duplicateOf": "Labyrinth 46%",
     "notes": null,
     "tags": [
       "Level",
       "Progress"
+    ]
+  },
+  {
+    "name": "Labyrinth",
+    "player": "GGonop",
+    "levelID": 152968655,
+    "date": "2026-11-25",
+    "length": 79,
+    "version": 2.2,
+    "submitter": "papsikdanya",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/jNQVG9iZPGo",
+    "showcaseVideo": "https://youtu.be/XIf0WXYzp5g",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
     ]
   },
   {
@@ -2257,6 +2910,26 @@
     ]
   },
   {
+    "name": "Moonshell",
+    "player": "Silk",
+    "levelID": 152271484,
+    "date": "2026-11-12",
+    "length": 29,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/PTxRNnAxGys",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
+    ]
+  },
+  {
     "name": "Murk 29-100%",
     "player": "NucDev",
     "levelID": null,
@@ -2274,6 +2947,26 @@
     "tags": [
       "Challenge",
       "Progress"
+    ]
+  },
+  {
+    "name": "Surface (Nerfed)",
+    "player": "Sevant",
+    "levelID": 66617223,
+    "date": "2026-11-04",
+    "length": 143,
+    "version": 2.2,
+    "submitter": "zSayorii",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/n1nUg3piO2A",
+    "showcaseVideo": "https://youtu.be/yWrBFazEOeA",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
     ]
   },
   {
@@ -2522,6 +3215,69 @@
       "Level",
       "Consistency",
       "Rated"
+    ]
+  },
+  {
+    "name": "Pretend 31%, 29% in a row",
+    "player": "noobyguy1",
+    "levelID": 148480458,
+    "date": "2026-11-28",
+    "length": 4,
+    "version": 2.2,
+    "submitter": "noobyguy1",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/dGoOrnf-Tg0",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Consistency"
+    ]
+  },
+  {
+    "name": "Promethean 93%, Quanteuse processing (0%), 77% in a row",
+    "player": "lua",
+    "levelID": null,
+    "date": "2026-11-28",
+    "length": 106,
+    "version": 2.2,
+    "submitter": "pixelfactorial",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/QwXhOf886pg",
+    "showcaseVideo": null,
+    "thumbnail": [
+      "https://levelthumbs.prevter.me/thumbnail/69333212",
+      "https://levelthumbs.prevter.me/thumbnail/117692518"
+    ],
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Miscalleneous"
+    ]
+  },
+  {
+    "name": "Quantum Dominator 46%",
+    "player": "Theitha",
+    "levelID": null,
+    "date": "2026-11-21",
+    "length": 45,
+    "version": 2.2,
+    "submitter": "anaphflora",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/1eudlbpPfuU",
+    "showcaseVideo": "https://youtu.be/b4odN8G_n1Q",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/f49674984e90b77bb364cbacd24b418ed228fc8e/images/thumbnails/Quantum%20Dominator.png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
@@ -2948,6 +3704,47 @@
     ]
   },
   {
+    "name": "Seojun in my life",
+    "player": "noobyguy1",
+    "levelID": 149636974,
+    "date": "2026-11-18",
+    "length": 4,
+    "version": 2.2,
+    "submitter": "gringleman",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/13cqO-7u9hA",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
+    ]
+  },
+  {
+    "name": "Sevvend Clubstep 200%",
+    "player": "t0xx",
+    "levelID": 120255728,
+    "date": "2026-11-28",
+    "length": 142,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/LrYHShOm3YI",
+    "showcaseVideo": "https://youtu.be/PPZE1RM0JBA",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Consistency",
+      "Rated"
+    ]
+  },
+  {
     "name": "Silent Acropolis (The Purgatory) 24-100%",
     "player": "Hover",
     "levelID": null,
@@ -3088,16 +3885,16 @@
     ]
   },
   {
-    "name": "Silent Circles (Starchman) 85%",
+    "name": "Silent Circles (Starchman) 86%",
     "player": "dewbbs",
     "levelID": null,
-    "date": "2026-08-16",
-    "length": 58,
+    "date": "2026-11-25",
+    "length": 59,
     "version": 2.2,
-    "submitter": "fwoggy",
+    "submitter": "gregtang47",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/Er1qYZHyVeg",
+    "video": "https://youtu.be/Smejt8yS_Us",
     "showcaseVideo": "https://youtu.be/6RCgII1G4Kw",
     "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/main/images/thumbnails/Silent%20Circles%20(Starchman).png",
     "duplicateOf": null,
@@ -3290,6 +4087,66 @@
     ]
   },
   {
+    "name": "SILVERROT 36-90%",
+    "player": "turtl",
+    "levelID": null,
+    "date": "2026-11-25",
+    "length": 31,
+    "version": 2.2,
+    "submitter": "lunetell",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/turtelgd/status/2125477899675557906",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "SILVERROT 39%",
+    "player": "JohnLikesDiamond",
+    "levelID": null,
+    "date": "2026-11-29",
+    "length": 26,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/VW7nZnv-9WM?t=5556",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "SILVERROT 54-100%",
+    "player": "JohnLikesDiamond",
+    "levelID": null,
+    "date": "2026-11-23",
+    "length": 25,
+    "version": 2.2,
+    "submitter": "lunetell",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/l06fiKfai6Q",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "SKC Enhanced 239%",
     "player": "Ellie",
     "levelID": 96099821,
@@ -3310,23 +4167,23 @@
     ]
   },
   {
-    "name": "SKRTSKRTSKRTSKRT 64%",
+    "name": "SKRTSKRTSKRTSKRT",
     "player": "nickname",
-    "levelID": null,
-    "date": "2026-10-26",
-    "length": 20,
+    "levelID": 152827426,
+    "date": "2026-11-22",
+    "length": 36,
     "version": 2.2,
-    "submitter": "zSayorii",
+    "submitter": "SupremeSDB",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/C3zU_FLw_mg",
-    "showcaseVideo": "https://youtu.be/bmZv7-jsTLE",
+    "video": "https://youtu.be/wHZ_WQlsKtA",
+    "showcaseVideo": "https://youtu.be/wUpyY-fAR1A",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
     "tags": [
       "Level",
-      "Progress"
+      "Verified"
     ]
   },
   {
@@ -3411,7 +4268,7 @@
   },
   {
     "name": "Slaughterhouse 1.1x 120hz Mobile 25-66%",
-    "player": "-",
+    "player": "vowtz",
     "levelID": 27690100,
     "date": "2026-05-27",
     "length": 19,
@@ -3434,7 +4291,7 @@
   },
   {
     "name": "Slaughterhouse 120hz Mobile 8-100% 4 deaths, 99.92% accuracy",
-    "player": "-",
+    "player": "vowtz",
     "levelID": 27690100,
     "date": "2026-08-10",
     "length": 51,
@@ -3456,16 +4313,16 @@
     ]
   },
   {
-    "name": "Slaughterhouse 120hz Mobile 16-82%",
-    "player": "-",
+    "name": "Slaughterhouse 120hz Mobile 82%",
+    "player": "vowtz",
     "levelID": 27690100,
-    "date": "2026-10-21",
-    "length": 38,
+    "date": "2026-11-14",
+    "length": 57,
     "version": 2.2,
-    "submitter": "anaphflora",
+    "submitter": "fwoggy",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/48V2IF14dGI",
+    "video": "https://youtu.be/oDglqRbxpPc",
     "showcaseVideo": "https://youtu.be/3zTp7cmsDXo",
     "thumbnail": null,
     "duplicateOf": null,
@@ -3479,7 +4336,7 @@
   },
   {
     "name": "Slaughterhouse 120hz Mobile 49-100%",
-    "player": "-",
+    "player": "vowtz",
     "levelID": 27690100,
     "date": "2026-02-15",
     "length": 25,
@@ -3545,6 +4402,47 @@
     ]
   },
   {
+    "name": "Solar Flare 75%, 100% in a row",
+    "player": "fusion425",
+    "levelID": 90390075,
+    "date": "2026-11-20",
+    "length": 114,
+    "version": 2.2,
+    "submitter": "gregtang47",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/fusion42507/status/2123670042776592668",
+    "showcaseVideo": "https://youtu.be/V2UFysszlyI",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Consistency",
+      "Rated"
+    ]
+  },
+  {
+    "name": "Sonic Wave Apeiron 27-100%",
+    "player": "Sunix",
+    "levelID": null,
+    "date": "2026-11-02",
+    "length": 90,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/sunaisx/status/2117116702387216628",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "Sonic Wave Apeiron 81%",
     "player": "Sunix",
     "levelID": null,
@@ -3604,6 +4502,7 @@
       "Progress"
     ]
   },
+
   {
     "name": "Subsuming Vortex 35-73%, 35-83%, 35-70% in a row",
     "player": "beto",
@@ -3646,6 +4545,26 @@
     ]
   },
   {
+    "name": "Tavo Akys 81%",
+    "player": "Jolas",
+    "levelID": null,
+    "date": "2026-11-26",
+    "length": 43,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/l7fk-e9YggU",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "Terminal Rampancy 60hz Mobile",
     "player": "Blinkkous",
     "levelID": 90057148,
@@ -3668,23 +4587,45 @@
     ]
   },
   {
-    "name": "The D3stroyer",
-    "player": "aivan",
-    "levelID": 138362153,
-    "date": "2026-08-28",
-    "length": 110,
+    "name": "The Wheelchair Man",
+    "player": "osb",
+    "levelID": 148605276,
+    "date": "2026-11-09",
+    "length": 15,
     "version": 2.2,
-    "submitter": "SupremeSDB",
+    "submitter": "Statera",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/fSnUfyvAo0o",
-    "showcaseVideo": null,
+    "video": "https://youtu.be/P4z1H_H-akA",
+    "showcaseVideo": "https://youtu.be/4jLJUvpY3Fs",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
+    ]
+  },
+  {
+    "name": "The Wonder of You 144hz Mobile",
+    "player": "KristageGD",
+    "levelID": 94858072,
+    "date": "2026-11-12",
+    "length": 64,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/r7WHrTXchyM",
+    "showcaseVideo": "https://youtu.be/xtS4ibDPGxE",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
     "tags": [
       "Level",
-      "Verified"
+      "Low Hertz",
+      "Rated",
+      "Mobile"
     ]
   },
   {
@@ -3951,6 +4892,26 @@
     ]
   },
   {
+    "name": "vees game show",
+    "player": "Silk",
+    "levelID": 151988991,
+    "date": "2026-11-07",
+    "length": 29,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/FSvbcb4HWDw",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
+    ]
+  },
+  {
     "name": "Verdudous 43%",
     "player": "Timy",
     "levelID": 86522520,
@@ -3963,6 +4924,66 @@
     "video": "https://youtu.be/GLJD0DBoyCw",
     "showcaseVideo": "https://youtu.be/7vOrH8WTrGc",
     "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/6deaeff9f7862b71d46c00591dfa93da8952a780/images/thumbnails/Verdudous.png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "warcora (Old) 11-88%",
+    "player": "seregiusz",
+    "levelID": 68898570,
+    "date": "2026-10-23",
+    "length": 47,
+    "version": 2.2,
+    "submitter": "raine",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/TsKGEO5KoXk",
+    "showcaseVideo": "https://youtu.be/MYdkpRubAEk",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "WarCora 25-100%",
+    "player": "seregiusz",
+    "levelID": 89189775,
+    "date": "2026-11-20",
+    "length": 40,
+    "version": 2.2,
+    "submitter": "marleywave",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/m9Lchqhwnis",
+    "showcaseVideo": "https://youtu.be/B3bQMvpiMtw",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "WarCora 63%",
+    "player": "seregiusz",
+    "levelID": 89189775,
+    "date": "2026-11-19",
+    "length": 34,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/m9Lchqhwnis",
+    "showcaseVideo": "https://youtu.be/B3bQMvpiMtw",
+    "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
     "tags": [
@@ -4011,24 +5032,26 @@
     ]
   },
   {
-    "name": "you when bee crusher 18-81%",
-    "player": "GuitGuit",
-    "levelID": 134734938,
-    "date": "2026-03-22",
-    "length": 92,
+    "name": "Wavterminal 60hz Mobile 33-85%",
+    "player": "KumiiGD",
+    "levelID": 128093374,
+    "date": "2026-11-26",
+    "length": 44,
     "version": 2.2,
-    "submitter": "Excryst",
+    "submitter": "anaphflora",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/-__1UXbUl3k",
-    "showcaseVideo": "https://youtu.be/nVCSi1iyXYw",
+    "video": "https://discord.com/channels/1122038339541934091/1122040444877025340/1575572952202874991",
+    "showcaseVideo": "https://youtu.be/ZmSaUOMyEEY",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
     "tags": [
       "Level",
+      "Low Hertz",
       "Progress",
-      "2P"
+      "Rated",
+      "Mobile"
     ]
   },
   {
@@ -4053,16 +5076,16 @@
     ]
   },
   {
-    "name": "you when bee crusher 63%",
+    "name": "you when bee crusher 82%",
     "player": "GuitGuit",
     "levelID": 134734938,
-    "date": "2026-03-23",
-    "length": 101,
+    "date": "2026-11-17",
+    "length": 131,
     "version": 2.2,
-    "submitter": "Excryst",
+    "submitter": "anaphflora",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/-zOzdx9okK4",
+    "video": "https://youtu.be/vA-Yyl8iSfE",
     "showcaseVideo": "https://youtu.be/nVCSi1iyXYw",
     "thumbnail": null,
     "duplicateOf": null,
@@ -4074,23 +5097,23 @@
     ]
   },
   {
-    "name": "ZANBOT 73%",
+    "name": "ZANBOT",
     "player": "Cala",
-    "levelID": null,
-    "date": "2026-10-17",
-    "length": 59,
+    "levelID": 152888266,
+    "date": "2026-11-24",
+    "length": 80,
     "version": 2.2,
-    "submitter": "fwoggy",
+    "submitter": "zFexty",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/e8TLaJaiFWU",
-    "showcaseVideo": null,
+    "video": "https://youtu.be/2dAiaCWb9gw",
+    "showcaseVideo": "https://youtu.be/SBGSSerSd1g",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
     "tags": [
       "Level",
-      "Progress"
+      "Verified"
     ]
   },
   {
