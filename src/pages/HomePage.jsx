@@ -18,8 +18,9 @@ const STAFF_ROLE_COLORS = {
 const STAFF_ROLE_CLASS = {
   "Owner": "home__editor-card--owner",
   "Elder Moderator": "home__editor-card--elder-moderator",
-  "List Moderator": "home__editor-card--list-moderator",
+  "Developer & List Helper": "home__editor-card--developer-&-list-helper",
   "Developer": "home__editor-card--developer",
+  "List Moderator": "home__editor-card--list-moderator",
   "List Helper": "home__editor-card--list-helper",
   "List & Website Helper": "home__editor-card--list-helper",
   "Server Moderator": "home__editor-card--server-moderator",
