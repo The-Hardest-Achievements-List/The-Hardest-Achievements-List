@@ -67,6 +67,14 @@ const EDITORS = [
     },
   },
   {
+    name: "Excryst",
+    roles: ["Developer & List Helper"],
+    url: {
+      youtube: "https://www.youtube.com/@excryst",
+      discord: "https://discord.com/users/997320515867922473",
+    },
+  },
+  {
     name: "QwidziT",
     roles: ["Developer"],
     url: {
@@ -90,22 +98,7 @@ const EDITORS = [
       discord: "https://discord.com/users/1367867627279614155",
     },
   },
-  {
-    name: "raine",
-    roles: ["List Moderator"],
-    url: {
-      youtube: "https://www.youtube.com/@rtwnr",
-      discord: null,
-    },
-  },
-  {
-    name: "Excryst",
-    roles: ["List & Website Helper"],
-    url: {
-      youtube: "https://www.youtube.com/@excryst",
-      discord: "https://discord.com/users/997320515867922473",
-    },
-  },
+
   {
     name: "Statera",
     roles: ["List Helper"],
