@@ -7,6 +7,7 @@ const STAFF_ROLE_COLORS = {
   "Owner": "#ff3900",
   "Elder Moderator": "#2943ee",
   "List Moderator": "#2599ff",
+  "Developer & List Helper": "9580ff",
   "Developer": "9580ff",
   "List Helper": "#4fddff",
   "List & Website Helper": "#4fddff",
