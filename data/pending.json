@@ -3724,27 +3724,6 @@
     ]
   },
   {
-    "name": "Sevvend Clubstep 200%",
-    "player": "t0xx",
-    "levelID": 120255728,
-    "date": "2026-11-28",
-    "length": 142,
-    "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/LrYHShOm3YI",
-    "showcaseVideo": "https://youtu.be/PPZE1RM0JBA",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Consistency",
-      "Rated"
-    ]
-  },
-  {
     "name": "Silent Acropolis (The Purgatory) 24-100%",
     "player": "Hover",
     "levelID": null,
