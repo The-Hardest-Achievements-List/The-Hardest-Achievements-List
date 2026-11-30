@@ -66,7 +66,7 @@ const EDITORS = [
   },
   {
     name: "Excryst",
-    roles: ["Developer & List Helper"],
+    roles: ["Developer"],
     url: {
       youtube: "https://www.youtube.com/@excryst",
       discord: "https://discord.com/users/997320515867922473",
