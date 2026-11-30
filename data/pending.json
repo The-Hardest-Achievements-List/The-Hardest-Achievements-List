@@ -1571,46 +1571,6 @@
     ]
   },
   {
-    "name": "Eternal Night 35-95%",
-    "player": "Al3xTT",
-    "levelID": 73011766,
-    "date": "2026-11-28",
-    "length": 55,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/6IMZkNKNdPQ",
-    "showcaseVideo": "https://youtu.be/zj6dKBpQZg8",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Eternal Night 38-100%",
-    "player": "Mizukii",
-    "levelID": 73011766,
-    "date": "2026-06-04",
-    "length": 59,
-    "version": 2.2,
-    "submitter": "QwidziT",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/cD3o9bOf_0w",
-    "showcaseVideo": "https://youtu.be/zj6dKBpQZg8",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
     "name": "Eternal Silence 1.3x 9-25% 2 deaths, 98.28% accuracy",
     "player": "blooklength",
     "levelID": 83476262,
