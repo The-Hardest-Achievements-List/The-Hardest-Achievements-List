@@ -2488,6 +2488,44 @@
     ]
   },
   {
+    "name": "KILLSTEALER",
+    "player": "kloone",
+    "levelID": 138781722,
+    "date": "2026-04-22",
+    "length": 241,
+    "version": 2.2,
+    "submitter": "Jerry_13",
+    "video": "https://youtu.be/uhH4oqWrsfo",
+    "showcaseVideo": "https://youtu.be/gljJwvCGbbw",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Rated"
+    ]
+  },
+  {
+    "name": "Subsuming Vortex",
+    "player": "Cursed",
+    "levelID": 127997391,
+    "date": "2025-11-11",
+    "length": 60,
+    "version": 2.2,
+    "submitter": "Exiled_Shade",
+    "video": "https://youtu.be/0eYG1ogJpIQ",
+    "showcaseVideo": "https://youtu.be/rh15xLXAKpU",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Rated"
+    ]
+  },
+  {
     "name": "Silent clubstep",
     "player": "noname228gg",
     "levelID": 4125776,
@@ -2581,6 +2619,25 @@
     ]
   },
   {
+    "name": "Penumbral",
+    "player": "w3rty",
+    "levelID": 134942736,
+    "date": "2026-03-05",
+    "length": 83,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "video": "https://youtu.be/nVHPFf13M-I",
+    "showcaseVideo": "https://youtu.be/d8uJzh872cs",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Rated"
+    ]
+  },
+  {
     "name": "Ultra Paracosm",
     "player": "Wity",
     "levelID": 138704906,
@@ -2617,25 +2674,6 @@
       "Progress",
       "Outdated Version",
       "Variant"
-    ]
-  },
-  {
-    "name": "Penumbral",
-    "player": "w3rty",
-    "levelID": 134942736,
-    "date": "2026-03-05",
-    "length": 83,
-    "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "video": "https://youtu.be/nVHPFf13M-I",
-    "showcaseVideo": "https://youtu.be/d8uJzh872cs",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Rated"
     ]
   },
   {
@@ -2864,44 +2902,6 @@
       "Level",
       "Progress",
       "Variant"
-    ]
-  },
-  {
-    "name": "KILLSTEALER",
-    "player": "kloone",
-    "levelID": 138781722,
-    "date": "2026-04-22",
-    "length": 241,
-    "version": 2.2,
-    "submitter": "Jerry_13",
-    "video": "https://youtu.be/uhH4oqWrsfo",
-    "showcaseVideo": "https://youtu.be/gljJwvCGbbw",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Rated"
-    ]
-  },
-  {
-    "name": "Subsuming Vortex",
-    "player": "Cursed",
-    "levelID": 127997391,
-    "date": "2025-11-11",
-    "length": 60,
-    "version": 2.2,
-    "submitter": "Exiled_Shade",
-    "video": "https://youtu.be/0eYG1ogJpIQ",
-    "showcaseVideo": "https://youtu.be/rh15xLXAKpU",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Rated"
     ]
   },
   {
@@ -5531,7 +5531,7 @@
   {
     "name": "Labyrinth 44-100%",
     "player": "GGonop",
-    "levelID": 153019208
+    "levelID": 153019208,
     "date": "2025-10-30",
     "length": 40,
     "version": 2.2,
@@ -9331,6 +9331,26 @@
       "Level",
       "Verified",
       "Rated"
+    ]
+  },
+  {
+    "name": "Bellatrix",
+    "player": "Dan2D",
+    "levelID": 146888428,
+    "date": "2026-08-13",
+    "length": 74,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/PbPa-NAIYYw?t=87",
+    "showcaseVideo": "https://youtu.be/Pd67zRxG97I",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
     ]
   },
   {
