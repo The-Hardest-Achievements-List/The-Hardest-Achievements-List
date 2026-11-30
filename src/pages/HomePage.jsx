@@ -6,7 +6,6 @@ import { formatDate } from "../utils/format";
 const STAFF_ROLE_COLORS = {
   "Owner": "#ff3900",
   "Elder Moderator": "#2943ee",
-  "Developer & List Helper": "#9580ff",
   "Developer": "#9580ff",
   "List Moderator": "#2599ff",
   "List Helper": "#4fddff",
@@ -18,7 +17,6 @@ const STAFF_ROLE_COLORS = {
 const STAFF_ROLE_CLASS = {
   "Owner": "home__editor-card--owner",
   "Elder Moderator": "home__editor-card--elder-moderator",
-  "Developer & List Helper": "home__editor-card--developer-&-list-helper",
   "Developer": "home__editor-card--developer",
   "List Moderator": "home__editor-card--list-moderator",
   "List Helper": "home__editor-card--list-helper",
@@ -31,7 +29,6 @@ const STAFF_ROLE_CLASS = {
 const STAFF_ROLE_PRIORITY = [
   "Owner",
   "Elder Moderator",
-  "Developer & List Helper",
   "Developer",
   "List Moderator",
   "List Helper",
