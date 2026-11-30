@@ -6817,6 +6817,27 @@
     ]
   },
   {
+    "name": "Sevvend Clubstep 200%",
+    "player": "t0xx",
+    "levelID": 120255728,
+    "date": "2026-11-28",
+    "length": 142,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/LrYHShOm3YI",
+    "showcaseVideo": "https://youtu.be/PPZE1RM0JBA",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Consistency",
+      "Rated"
+    ]
+  },
+  {
     "name": "if FF was lvl 1",
     "player": "DenseCabbage",
     "levelID": 92787811,
@@ -7918,29 +7939,6 @@
       "Level",
       "Consistency",
       "Rated"
-    ]
-  },
-  {
-    "name": "Sevvend Clubstep 62%, 100% in a row",
-    "player": "Kot",
-    "levelID": 120255728,
-    "date": "2025-11-09",
-    "length": 115,
-    "version": 2.2,
-    "submitter": "anaphflora",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/uKfanoWnTWU",
-    "showcaseVideo": "https://youtu.be/PPZE1RM0JBA",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Consistency",
-      "Rated",
-      "Tentative",
-      "Pending Removal"
     ]
   },
   {
