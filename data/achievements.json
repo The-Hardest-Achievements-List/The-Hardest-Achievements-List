@@ -7054,25 +7054,6 @@
     ]
   },
   {
-    "name": "CHIL",
-    "player": "Coco",
-    "levelID": 114281093,
-    "date": "2025-08-31",
-    "length": 62,
-    "version": 2.2,
-    "submitter": "kyle1saurus",
-    "video": "https://youtu.be/DROMiCc2ZRM",
-    "showcaseVideo": "https://youtu.be/Mi49wryCl0E",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Rated"
-    ]
-  },
-  {
     "name": "Map of Problematique",
     "player": "seels",
     "levelID": 91736575,
@@ -7253,6 +7234,25 @@
     "submitter": "QwidziT",
     "video": "https://youtu.be/pIHOHz3i0Rw",
     "showcaseVideo": "https://youtu.be/4P-A0_CfMXY",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Rated"
+    ]
+  },
+  {
+    "name": "CHIL",
+    "player": "Coco",
+    "levelID": 114281093,
+    "date": "2025-08-31",
+    "length": 62,
+    "version": 2.2,
+    "submitter": "kyle1saurus",
+    "video": "https://youtu.be/DROMiCc2ZRM",
+    "showcaseVideo": "https://youtu.be/Mi49wryCl0E",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
