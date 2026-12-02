@@ -1055,25 +1055,6 @@
     ]
   },
   {
-    "name": "Eternal Silence 1 death, 100% accuracy",
-    "player": "noname228gg",
-    "levelID": 83476262,
-    "date": "2026-05-03",
-    "length": 90,
-    "version": 2.2,
-    "submitter": "kittycatiscute",
-    "video": "https://youtu.be/oqo6Pk72KQo",
-    "showcaseVideo": "https://youtu.be/CwCfTVxTtB0",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": "Rounding up by Mega Hack, actual accuracy is between 99.995% to 99.999%",
-    "tags": [
-      "Level",
-      "Progress",
-      "Noclip"
-    ]
-  },
-  {
     "name": "Eternal Silence 75%",
     "player": "cc478",
     "levelID": 83476262,
@@ -1125,6 +1106,25 @@
     "tags": [
       "Level",
       "Progress"
+    ]
+  },
+  {
+    "name": "Eternal Silence 1 death, 100% accuracy",
+    "player": "noname228gg",
+    "levelID": 83476262,
+    "date": "2026-05-03",
+    "length": 90,
+    "version": 2.2,
+    "submitter": "kittycatiscute",
+    "video": "https://youtu.be/oqo6Pk72KQo",
+    "showcaseVideo": "https://youtu.be/CwCfTVxTtB0",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": "Rounding up by Mega Hack, actual accuracy is between 99.995% to 99.999%",
+    "tags": [
+      "Level",
+      "Progress",
+      "Noclip"
     ]
   },
   {
