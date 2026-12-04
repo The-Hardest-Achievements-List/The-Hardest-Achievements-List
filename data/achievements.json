@@ -2983,6 +2983,27 @@
     ]
   },
   {
+    "name": "Silentman Adventures",
+    "player": "nickname",
+    "levelID": 147442928,
+    "date": "2026-08-21",
+    "length": 87,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/NE89R0tA8fU",
+    "showcaseVideo": "https://youtu.be/y3qMBVEbIuw",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Tentative"
+    ]
+  },
+  {
     "name": "Anathema",
     "player": "Whizkid05",
     "levelID": 112313819,
@@ -3149,27 +3170,6 @@
       "Level",
       "Consistency",
       "Rated"
-    ]
-  },
-  {
-    "name": "Silentman Adventures",
-    "player": "nickname",
-    "levelID": 147442928,
-    "date": "2026-08-21",
-    "length": 87,
-    "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/NE89R0tA8fU",
-    "showcaseVideo": "https://youtu.be/y3qMBVEbIuw",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Tentative"
     ]
   },
   {
