@@ -3098,6 +3098,25 @@
     ]
   },
   {
+    "name": "SANGUINE",
+    "player": "spookdd",
+    "levelID": 146538900,
+    "date": "2026-08-07",
+    "length": 67,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "video": "https://youtu.be/cBVlGzobmsA",
+    "showcaseVideo": "https://youtu.be/xPUHo4FbvqU",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Tentative"
+    ]
+  },
+  {
     "name": "Slaughterhouse start",
     "player": "Edwarduk",
     "levelID": 138578527,
@@ -4583,25 +4602,6 @@
       "Level",
       "Consistency",
       "Rated",
-      "Tentative"
-    ]
-  },
-  {
-    "name": "SANGUINE",
-    "player": "spookdd",
-    "levelID": 146538900,
-    "date": "2026-08-07",
-    "length": 67,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "video": "https://youtu.be/cBVlGzobmsA",
-    "showcaseVideo": "https://youtu.be/xPUHo4FbvqU",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
       "Tentative"
     ]
   },
