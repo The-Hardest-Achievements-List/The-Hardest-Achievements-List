@@ -7051,29 +7051,6 @@
     ]
   },
   {
-    "name": "Aeternus 120hz Mobile 24-34%",
-    "player": "Silkizinho",
-    "levelID": 102647436,
-    "date": "2026-07-17",
-    "length": 8,
-    "version": 2.2,
-    "submitter": "bmc",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/VPEfaCBV-3I",
-    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Low Hertz",
-      "Progress",
-      "Mobile",
-      "Tentative"
-    ]
-  },
-  {
     "name": "Map of Problematique",
     "player": "seels",
     "levelID": 91736575,
@@ -7261,6 +7238,29 @@
       "Level",
       "Verified",
       "Rated"
+    ]
+  },
+  {
+    "name": "Aeternus 120hz Mobile 24-34%",
+    "player": "Silkizinho",
+    "levelID": 102647436,
+    "date": "2026-07-17",
+    "length": 8,
+    "version": 2.2,
+    "submitter": "bmc",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/VPEfaCBV-3I",
+    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Progress",
+      "Mobile",
+      "Tentative"
     ]
   },
   {
