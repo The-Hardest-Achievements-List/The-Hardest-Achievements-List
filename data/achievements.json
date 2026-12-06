@@ -7302,6 +7302,26 @@
     ]
   },
   {
+    "name": "unknown (Unnerfed) 11-100% 1 death, 99.99% accuracy",
+    "player": "Emp",
+    "levelID": 70003258,
+    "date": "2026-12-06",
+    "length": 39,
+    "version": 2.2,
+    "submitter": "Emp",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/qjWfAJxdN5I",
+    "showcaseVideo": "https://youtu.be/CKx97-AeOuI".
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Noclip"
+    ]
+  },
+  {
     "name": "unknown (Unnerfed) 80%",
     "player": "ffzer",
     "levelID": 70003258,
