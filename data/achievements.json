@@ -1247,24 +1247,6 @@
     ]
   },
   {
-    "name": "Heliopolis (Ver. 1) 37-100%",
-    "player": "Zoink",
-    "levelID": 136530685,
-    "date": "2026-05-10",
-    "length": 87,
-    "version": 2.2,
-    "submitter": "Arcadie",
-    "video": "https://youtu.be/8U0NPdsK8s4?t=5873",
-    "showcaseVideo": "https://youtu.be/BipoaXc-ASQ",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/cc5271beef9f869dbd2cff88c85d246abbf4fc55/images/thumbnails/Heliopolis%20(Ver.%201).png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
     "name": "Silent clubstep 14%, 18%, 40%, 19%, 62%, 63% in a row",
     "player": "noname228gg",
     "levelID": 4125776,
@@ -2269,6 +2251,25 @@
     "video": "https://youtu.be/OCyCMPj_RIQ",
     "showcaseVideo": "https://youtu.be/DDaO-V12JGY",
     "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress",
+      "Tentative"
+    ]
+  },
+  {
+    "name": "Heliopolis (Ver. 1) 37-100%",
+    "player": "Zoink",
+    "levelID": 136530685,
+    "date": "2026-05-10",
+    "length": 87,
+    "version": 2.2,
+    "submitter": "Arcadie",
+    "video": "https://youtu.be/8U0NPdsK8s4?t=5873",
+    "showcaseVideo": "https://youtu.be/BipoaXc-ASQ",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/cc5271beef9f869dbd2cff88c85d246abbf4fc55/images/thumbnails/Heliopolis%20(Ver.%201).png",
     "duplicateOf": null,
     "notes": null,
     "tags": [
@@ -7312,7 +7313,7 @@
     "estimateLower": null,
     "estimateUpper": null,
     "video": "https://youtu.be/qjWfAJxdN5I",
-    "showcaseVideo": "https://youtu.be/CKx97-AeOuI".
+    "showcaseVideo": "https://youtu.be/CKx97-AeOuI",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
