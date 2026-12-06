@@ -7302,6 +7302,24 @@
     ]
   },
   {
+    "name": "unknown (Unnerfed) 80%",
+    "player": "ffzer",
+    "levelID": 70003258,
+    "date": "2025-11-25",
+    "length": 32,
+    "version": 2.2,
+    "submitter": "kyle1saurus",
+    "video": "https://youtu.be/cIevykznhZQ",
+    "showcaseVideo": "https://youtu.be/CKx97-AeOuI",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "Eternal Silence 1.3x 4-9%",
     "player": "blooklength",
     "levelID": 83476262,
