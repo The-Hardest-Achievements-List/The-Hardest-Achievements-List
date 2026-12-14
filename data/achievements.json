@@ -5074,6 +5074,26 @@
     ]
   },
   {
+    "name": "SKRTSKRTSKRTSKRT",
+    "player": "nickname",
+    "levelID": 152827426,
+    "date": "2026-11-22",
+    "length": 36,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/wHZ_WQlsKtA",
+    "showcaseVideo": "https://youtu.be/wUpyY-fAR1A",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
+    ]
+  },
+  {
     "name": "Akashic Records 60hz",
     "player": "Cejelost",
     "levelID": 58150142,
