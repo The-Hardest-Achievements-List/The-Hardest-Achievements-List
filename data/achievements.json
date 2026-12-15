@@ -1697,6 +1697,27 @@
     ]
   },
   {
+    "name": "IT MEANS EVERYTHING",
+    "player": "Waltty",
+    "levelID": 106165639,
+    "date": "2026-11-13",
+    "length": 68,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/_QV11PEwiIo",
+    "showcaseVideo": "https://youtu.be/9nSkkXZ628E",
+    "thumbnail": null,
+    "duplicateOf": "IT MEANS EVERYTHING 61%",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Tentative"
+    ]
+  },
+  {
     "name": "Antarctic Lights",
     "player": "Axinity",
     "levelID": 144988390,
@@ -1993,25 +2014,6 @@
     "tags": [
       "Level",
       "Consistency"
-    ]
-  },
-  {
-    "name": "IT MEANS EVERYTHING 33-75%, 37% in a row",
-    "player": "Waltty",
-    "levelID": 106165639,
-    "date": "2025-10-10",
-    "length": 50,
-    "version": 2.2,
-    "submitter": "Emp",
-    "video": "https://youtu.be/Cy52QePuvk4?t=46",
-    "showcaseVideo": "https://youtu.be/9nSkkXZ628E",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Consistency",
-      "Pending Removal"
     ]
   },
   {
@@ -4126,25 +4128,6 @@
       "Low Hertz",
       "Mobile",
       "Outdated Version"
-    ]
-  },
-  {
-    "name": "IT MEANS EVERYTHING 61%",
-    "player": "Waltty",
-    "levelID": 106165639,
-    "date": "2025-10-20",
-    "length": 43,
-    "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "video": "https://youtu.be/wtsiiTzQ5jQ",
-    "showcaseVideo": "https://youtu.be/9nSkkXZ628E",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress",
-      "Pending Removal"
     ]
   },
   {
