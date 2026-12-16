@@ -1853,24 +1853,6 @@
     ]
   },
   {
-    "name": "Heliopolis (Ver. 1) 27-73%",
-    "player": "Zoink",
-    "levelID": 136530685,
-    "date": "2025-10-02",
-    "length": 64,
-    "version": 2.2,
-    "submitter": "Quinnsapian",
-    "video": "https://youtu.be/3ChUgKt50U8?t=504",
-    "showcaseVideo": "https://youtu.be/BipoaXc-ASQ",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/cc5271beef9f869dbd2cff88c85d246abbf4fc55/images/thumbnails/Heliopolis%20(Ver.%201).png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
     "name": "Angelicide (May 2026) 48-95%",
     "player": "Druki",
     "levelID": 120478542,
@@ -3023,6 +3005,24 @@
       "Level",
       "Verified",
       "Rated"
+    ]
+  },
+  {
+    "name": "Heliopolis (Ver. 1) 27-73%",
+    "player": "Zoink",
+    "levelID": 136530685,
+    "date": "2025-10-02",
+    "length": 64,
+    "version": 2.2,
+    "submitter": "Quinnsapian",
+    "video": "https://youtu.be/3ChUgKt50U8?t=504",
+    "showcaseVideo": "https://youtu.be/BipoaXc-ASQ",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/cc5271beef9f869dbd2cff88c85d246abbf4fc55/images/thumbnails/Heliopolis%20(Ver.%201).png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
