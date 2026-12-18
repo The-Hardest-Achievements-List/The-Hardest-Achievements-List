@@ -1697,27 +1697,6 @@
     ]
   },
   {
-    "name": "IT MEANS EVERYTHING",
-    "player": "Waltty",
-    "levelID": 106165639,
-    "date": "2026-11-13",
-    "length": 68,
-    "version": 2.2,
-    "submitter": "fwoggy",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/_QV11PEwiIo",
-    "showcaseVideo": "https://youtu.be/9nSkkXZ628E",
-    "thumbnail": null,
-    "duplicateOf": "IT MEANS EVERYTHING 61%",
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Tentative"
-    ]
-  },
-  {
     "name": "Antarctic Lights",
     "player": "Axinity",
     "levelID": 144988390,
@@ -2036,26 +2015,6 @@
     ]
   },
   {
-    "name": "Quanteuse processing",
-    "player": "Zoink",
-    "levelID": 117692518,
-    "date": "2024-12-31",
-    "length": 103,
-    "version": 2.2,
-    "submitter": "Arcadie",
-    "video": "https://youtu.be/j5NC0u1Q91Q",
-    "showcaseVideo": "https://youtu.be/dSVKCPvO-cA",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Rated",
-      "Tentative"
-    ]
-  },
-  {
     "name": "Vehemence (wPopoff Old) 39%",
     "player": "wPopoff",
     "levelID": 96572223,
@@ -2129,6 +2088,47 @@
       "Level",
       "Verified",
       "Rated"
+    ]
+  },
+  {
+    "name": "IT MEANS EVERYTHING",
+    "player": "Waltty",
+    "levelID": 106165639,
+    "date": "2026-11-13",
+    "length": 68,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/_QV11PEwiIo",
+    "showcaseVideo": "https://youtu.be/9nSkkXZ628E",
+    "thumbnail": null,
+    "duplicateOf": "IT MEANS EVERYTHING 61%",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Tentative"
+    ]
+  },
+  {
+    "name": "Quanteuse processing",
+    "player": "Zoink",
+    "levelID": 117692518,
+    "date": "2024-12-31",
+    "length": 103,
+    "version": 2.2,
+    "submitter": "Arcadie",
+    "video": "https://youtu.be/j5NC0u1Q91Q",
+    "showcaseVideo": "https://youtu.be/dSVKCPvO-cA",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Rated",
+      "Tentative"
     ]
   },
   {
