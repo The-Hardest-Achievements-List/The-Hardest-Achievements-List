@@ -2608,14 +2608,14 @@
     ]
   },
   {
-    "name": "Aeternus 42-60%",
+    "name": "Aeternus 42-61%",
     "player": "FlinGuSPluNkuS",
     "levelID": 102647436,
-    "date": "2026-10-30",
+    "date": "2026-12-19",
     "length": 14,
     "version": 2.2,
-    "submitter": "Silkizinho",
-    "video": "https://youtu.be/e4coQ9ANqik",
+    "submitter": "lunetell",
+    "video": "https://youtu.be/1dkhhx_70m8",
     "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
     "thumbnail": null,
     "duplicateOf": null,
@@ -7227,6 +7227,27 @@
     ]
   },
   {
+    "name": "Dajski",
+    "player": "Browar",
+    "levelID": 147209756,
+    "date": "2026-08-17",
+    "length": 61,
+    "version": 2.2,
+    "submitter": "Statera",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/xVud9hUilqc",
+    "showcaseVideo": "https://youtu.be/xSFukhndumg",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Rated"
+    ]
+  },
+  {
     "name": "Aeternus 120hz Mobile 24-34%",
     "player": "Silkizinho",
     "levelID": 102647436,
@@ -9510,27 +9531,6 @@
     "tags": [
       "Level",
       "Progress"
-    ]
-  },
-  {
-    "name": "Dajski",
-    "player": "Browar",
-    "levelID": 147209756,
-    "date": "2026-08-17",
-    "length": 61,
-    "version": 2.2,
-    "submitter": "Statera",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/xVud9hUilqc",
-    "showcaseVideo": "https://youtu.be/xSFukhndumg",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Rated"
     ]
   },
   {
