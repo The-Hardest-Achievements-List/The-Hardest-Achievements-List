@@ -2015,24 +2015,6 @@
     ]
   },
   {
-    "name": "Lesopowal",
-    "player": "Bacon",
-    "levelID": 137886942,
-    "date": "2025-04-05",
-    "length": 101,
-    "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "video": "https://youtu.be/RTXnFHkGO_g",
-    "showcaseVideo": "https://youtu.be/t7wM3sbJdkg",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified"
-    ]
-  },
-  {
     "name": "Aeternus 23%",
     "player": "dewbbs",
     "levelID": 102647436,
@@ -2123,6 +2105,24 @@
     "estimateUpper": null,
     "video": "https://youtu.be/vV_IzkpM58w",
     "showcaseVideo": "https://youtu.be/fRi7K9qwq9Q",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
+    ]
+  },
+  {
+    "name": "Lesopowal",
+    "player": "Bacon",
+    "levelID": 137886942,
+    "date": "2025-04-05",
+    "length": 101,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "video": "https://youtu.be/RTXnFHkGO_g",
+    "showcaseVideo": "https://youtu.be/t7wM3sbJdkg",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
