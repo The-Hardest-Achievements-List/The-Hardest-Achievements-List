@@ -7696,8 +7696,8 @@
     ]
   },
   {
-    "name": "KOCMOC (ROZE GD) 51%",
-    "player": "ROZE GD",
+    "name": "KOCMOC (ROZE) 51%",
+    "player": "ROZE",
     "levelID": null,
     "date": "2025-08-03",
     "length": 42,
@@ -13520,7 +13520,7 @@
   },
   {
     "name": "Widestep",
-    "player": "{出見塩} Demishio",
+    "player": "Demishio",
     "levelID": 69289606,
     "date": "2021-05-21",
     "length": 75,
