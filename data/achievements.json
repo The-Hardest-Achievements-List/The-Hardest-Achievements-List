@@ -1698,27 +1698,6 @@
     ]
   },
   {
-    "name": "Aeternus 60-100%",
-    "player": "Bacon",
-    "levelID": 102647436,
-    "date": "2026-10-23",
-    "length": 30,
-    "version": 2.2,
-    "submitter": "ad3usgmd",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/m0gtnrgfoN0",
-    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress",
-      "Tentative"
-    ]
-  },
-  {
     "name": "SARY NEVER CLEAR (Optic Sunflow, Anro)",
     "player": "Anro",
     "levelID": 150967946,
@@ -2012,6 +1991,27 @@
     "tags": [
       "Level",
       "Progress"
+    ]
+  },
+  {
+    "name": "Aeternus 60-100%",
+    "player": "Bacon",
+    "levelID": 102647436,
+    "date": "2026-10-23",
+    "length": 30,
+    "version": 2.2,
+    "submitter": "ad3usgmd",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/m0gtnrgfoN0",
+    "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress",
+      "Tentative"
     ]
   },
   {
