@@ -4590,6 +4590,26 @@
     ]
   },
   {
+    "name": "chloride hexahydrate",
+    "player": "funkydoug",
+    "levelID": 147439475,
+    "date": "2026-08-21",
+    "length": 4,
+    "version": 2.2,
+    "submitter": "anduval",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/rCwzBWuAqS4?t=42",
+    "showcaseVideo": "https://youtu.be/lZkHGZuboYM",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
+    ]
+  },
+  {
     "name": "Abyss of Darkness",
     "player": "Cursed",
     "levelID": 49896559,
