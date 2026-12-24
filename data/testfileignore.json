@@ -246,7 +246,7 @@
     ]
   },
   {
-    "name": "Aeternus 51-92% 2 deaths, 99.97% accuracy",
+    "name": "Aeternus 51-92% 2 deaths, 99.% accuracy",
     "player": "Bacon",
     "levelID": 102647436,
     "date": "2026-10-17",
@@ -268,15 +268,15 @@
   },
   {
     "name": "Aeternus 56-78%",
-    "player": "andro",
+    "player": "wShock",
     "levelID": 102647436,
-    "date": "2026-11-27",
+    "date": "2026-12-04",
     "length": 16,
     "version": 2.2,
-    "submitter": "SupremeSDB",
+    "submitter": "fwoggy",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/6zd9IqG6Z5Y",
+    "video": "https://youtu.be/E74Yj3lbUdY",
     "showcaseVideo": "https://youtu.be/ohpqB72CrCM",
     "thumbnail": null,
     "duplicateOf": null,
@@ -479,26 +479,6 @@
     "estimateLower": null,
     "estimateUpper": null,
     "video": "https://youtu.be/1oydiX_eRCY",
-    "showcaseVideo": "https://youtu.be/LMsjqNrN17Q",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/999672023f1328b154d8a0dd4746d773b7e8edb6/images/thumbnails/ARE.png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "ARE 37%",
-    "player": "BONN GD",
-    "levelID": null,
-    "date": "2026-10-18",
-    "length": 31,
-    "version": 2.2,
-    "submitter": "NatalieMeow",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/UIqCxoEPlUU",
     "showcaseVideo": "https://youtu.be/LMsjqNrN17Q",
     "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/999672023f1328b154d8a0dd4746d773b7e8edb6/images/thumbnails/ARE.png",
     "duplicateOf": null,
@@ -975,6 +955,26 @@
       "Level",
       "Low Hertz",
       "Rated"
+    ]
+  },
+  {
+    "name": "chloride hexahydrate",
+    "player": "babapro",
+    "levelID": 147439475,
+    "date": "2026-08-21",
+    "length": 4,
+    "version": 2.2,
+    "submitter": "anduval",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/rCwzBWuAqS4?t=42",
+    "showcaseVideo": "https://youtu.be/lZkHGZuboYM",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
     ]
   },
   {
@@ -1994,7 +1994,7 @@
       "Progress"
     ]
   },
-   {
+  {
     "name": "Hades 30-60%",
     "player": "mariner",
     "levelID": null,
@@ -2052,26 +2052,6 @@
     "tags": [
       "Level",
       "Consistency"
-    ]
-  },
-  {
-    "name": "Heliopolis 38-100%",
-    "player": "Zoink",
-    "levelID": 136530685,
-    "date": "2026-11-24",
-    "length": 85,
-    "version": 2.2,
-    "submitter": "fwoggy",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/jJvXzSjR4yk?t=1730",
-    "showcaseVideo": "https://youtu.be/ccMJ30WY764",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
     ]
   },
   {
@@ -2416,6 +2396,26 @@
     ]
   },
   {
+    "name": "IT MEANS EVERYTHING",
+    "player": "Waltty",
+    "levelID": 106165639,
+    "date": "2026-11-13",
+    "length": 68,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/_QV11PEwiIo",
+    "showcaseVideo": "https://youtu.be/9nSkkXZ628E",
+    "thumbnail": null,
+    "duplicateOf": "IT MEANS EVERYTHING 61%",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
+    ]
+  },
+  {
     "name": "Jevans Demise 64%",
     "player": "Jevan",
     "levelID": null,
@@ -2516,29 +2516,6 @@
     ]
   },
   {
-    "name": "KOCMOC 120hz Mobile 6-83%",
-    "player": "Tuhupolko",
-    "levelID": 87665224,
-    "date": "2026-11-20",
-    "length": 57,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/FB0v27DEnrg",
-    "showcaseVideo": "https://youtu.be/ulaXL0SdzZk",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Low Hertz",
-      "Progress",
-      "Rated",
-      "Mobile"
-    ]
-  },
-  {
     "name": "KOCMOC 120hz Mobile 40-100%",
     "player": "Tuhupolko",
     "levelID": 87665224,
@@ -2619,7 +2596,7 @@
     "video": "https://youtu.be/XBNo9eW-Tpg",
     "showcaseVideo": "https://youtu.be/PfPOih94r7c",
     "thumbnail": null,
-    "duplicateOf":[
+    "duplicateOf": [
       "Labyrinth (Unnerfed) 29-73%",
       "Labyrinth (Unnerfed) 44-100%"
     ],
@@ -3258,26 +3235,6 @@
     "tags": [
       "Level",
       "Progress"
-    ]
-  },
-  {
-    "name": "RIVEREVER 186%",
-    "player": "privarskii",
-    "levelID": 109889043,
-    "date": "2026-11-03",
-    "length": 84,
-    "version": 2.2,
-    "submitter": "TYATAPKA",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/rG1yfQ9jQK4",
-    "showcaseVideo": "https://youtu.be/fBM8NH4_BFs",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Consistency"
     ]
   },
   {
@@ -4238,7 +4195,7 @@
   },
   {
     "name": "Sodium Oxybutyrate 60hz Mobile",
-    "player": "funkydoug",
+    "player": "babapro",
     "levelID": 117982339,
     "date": "2026-09-27",
     "length": 6,
@@ -4381,7 +4338,6 @@
       "Progress"
     ]
   },
-
   {
     "name": "Subsuming Vortex 35-73%, 35-83%, 35-70% in a row",
     "player": "beto",
@@ -4993,6 +4949,328 @@
     "tags": [
       "Level",
       "Consistency"
+    ]
+  },
+  {
+    "name": "CHIL 73%, 95% in a row",
+    "player": "Thelifinof",
+    "levelID": 114281093,
+    "date": "2026-11-30",
+    "length": 127,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/x5clPPBzlfg?t=6120",
+    "showcaseVideo": "https://www.youtube.com/watch?v=DROMiCc2ZRM&t=4s",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Rated",
+      "Consistency"
+    ]
+  },
+  {
+    "name": "Eternal Night 25-100% 1 death, 99.99% accuracy",
+    "player": "Al3xTT",
+    "levelID": null,
+    "date": "2026-12-01",
+    "length": 69,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=4hRzLhCAYB8",
+    "showcaseVideo": "https://www.youtube.com/watch?v=zj6dKBpQZg8",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Progress",
+      "Level",
+      "Noclip"
+    ]
+  },
+  {
+    "name": "Amethyst 144hz Mobile 19-38%, 37-54% in a row",
+    "player": "VERTOP",
+    "levelID": 119550490,
+    "date": "2026-11-30",
+    "length": 32,
+    "version": 2.2,
+    "submitter": null,
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=JEjD1v3wAwY",
+    "showcaseVideo": "https://www.youtube.com/watch?v=bcxqTbxhOe0",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Rated",
+      "Mobile",
+      "Consistency"
+    ]
+  },
+  {
+    "name": "Heliopolis 27-100%",
+    "player": "Zoink",
+    "levelID": 136530685,
+    "date": "2026-12-01",
+    "length": 100,
+    "version": 2.2,
+    "submitter": "lunetell",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=2xoxF3F9Eg8&t=9802s",
+    "showcaseVideo": "https://www.youtube.com/watch?v=ccMJ30WY764",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Progress",
+      "Level"
+    ]
+  },
+  {
+    "name": "PigStep 74%",
+    "player": "Krowsong",
+    "levelID": 104984889,
+    "date": "2026-12-02",
+    "length": 106,
+    "version": 2.2,
+    "submitter": "Statera",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=2t7-eH8hGuo",
+    "showcaseVideo": "https://www.youtube.com/watch?v=15wb7RLledU",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Progress",
+      "Level"
+    ]
+  },
+  {
+    "name": "ARE 44%",
+    "player": "BONN GD",
+    "levelID": null,
+    "date": "2026-12-02",
+    "length": 42,
+    "version": 2.2,
+    "submitter": "kittycatiscute",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=aBJftIeN-jU",
+    "showcaseVideo": "https://www.youtube.com/watch?v=LMsjqNrN17Q",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Progress",
+      "Level"
+    ]
+  },
+  {
+    "name": "Eclipse 100%",
+    "player": "Kyy",
+    "levelID": 124722258,
+    "date": "2025-09-16",
+    "length": 80,
+    "version": 2.2,
+    "submitter": "Statera",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=xLm0ClnvCNE",
+    "showcaseVideo": "https://www.youtube.com/watch?v=Vq3r_4ELf4g",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
+    ]
+  },
+  {
+    "name": "Moonshell 100%",
+    "player": "Silk",
+    "levelID": 152271484,
+    "date": "2026-12-02",
+    "length": 62,
+    "version": 2.2,
+    "submitter": "gringleman",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=78HiLSV0h_E",
+    "showcaseVideo": "https://www.youtube.com/watch?v=9Tpox-TxJCU",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
+    ]
+  },
+  {
+    "name": "Voltage 120hz Mobile 36-100%",
+    "player": "1qawsz",
+    "levelID": 131599104,
+    "date": "2024-04-06",
+    "length": 41,
+    "version": 2.2,
+    "submitter": "whyamheret_t",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=SwY_e3YyWhg",
+    "showcaseVideo": "https://www.youtube.com/watch?v=wssAnZ4JGOs",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Mobile",
+      "Low Hertz"
+    ]
+  },
+  {
+    "name": "Sevvend Clubstar 69%",
+    "player": "kirce",
+    "levelID": null,
+    "date": "2026-12-04",
+    "length": 66,
+    "version": 2.2,
+    "submitter": "QwidziT",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=-WTMToYRPes",
+    "showcaseVideo": "https://www.youtube.com/watch?v=PPZE1RM0JBA",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "KOCMOC 120hz Mobile 6-92%",
+    "player": "Tuhupolko",
+    "levelID": 87665224,
+    "date": "2026-12-04",
+    "length": 77,
+    "version": 2.2,
+    "submitter": "jytghertaggfdg",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=-gqBQSaeFl0",
+    "showcaseVideo": "https://youtu.be/ulaXL0SdzZk",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Progress",
+      "Rated",
+      "Mobile"
+    ]
+  },
+  {
+    "name": "LimeWire 40-95%",
+    "player": "finley",
+    "levelID": null,
+    "date": "2026-07-15",
+    "length": 31,
+    "version": 2.2,
+    "submitter": "whyamheret_t",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/iamfinleyy/status/2077143799231324309?s=20",
+    "showcaseVideo": "https://youtu.be/CN18I01OzWQ",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/2d9b008ab708bb1286cbb69c85bb6bf62890fa07/images/thumbnails/LimeWire.png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Ultra RealistiK 43%-65%",
+    "player": "marleywave",
+    "levelID": 143357580,
+    "date": "2026-12-04",
+    "length": 10,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://www.youtube.com/watch?v=hcjzqGeh60A",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "HAUNT 43%",
+    "player": "Kaza",
+    "levelID": null,
+    "date": "2026-05-14",
+    "length": 26,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/Kaza_GD/status/2054770806513672265",
+    "showcaseVideo": "https://www.youtube.com/watch?v=PdhgpedjC0Q",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": []
+  },
+  {
+    "name": "HAUNT 25-71%",
+    "player": "Kaza",
+    "levelID": null,
+    "date": "2026-05-14",
+    "length": 25,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/Kaza_GD/status/2054770806513672265",
+    "showcaseVideo": "https://www.youtube.com/watch?v=PdhgpedjC0Q",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": []
+  },
+  {
+    "name": "Heliopolis 16-96%",
+    "player": "Zoink",
+    "levelID": 136530685,
+    "date": "2026-12-07",
+    "length": 110,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/xrh-3AVZlKQ?t=32m02s",
+    "showcaseVideo": "https://www.youtube.com/watch?v=ccMJ30WY764",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Progress",
+      "Level"
     ]
   }
 ]
