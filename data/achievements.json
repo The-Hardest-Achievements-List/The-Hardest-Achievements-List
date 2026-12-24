@@ -1620,6 +1620,27 @@
     ]
   },
   {
+    "name": "Labyrinth",
+    "player": "GGonop",
+    "levelID": 152968655,
+    "date": "2026-11-25",
+    "length": 79,
+    "version": 2.2,
+    "submitter": "papsikdanya",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/jNQVG9iZPGo",
+    "showcaseVideo": "https://youtu.be/XIf0WXYzp5g",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Tentative"
+    ]
+  },
+  {
     "name": "Sakupen Clubstep 4-22%, (4-6%, 4-5%), 4-18%, 4-8% in a row",
     "player": "cc478",
     "levelID": 149221498,
