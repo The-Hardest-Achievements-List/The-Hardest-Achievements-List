@@ -7868,6 +7868,26 @@
     ]
   },
   {
+    "name": "Diffraction",
+    "player": "Gamingbyte",
+    "levelID": 154403962,
+    "date": "2026-12-22",
+    "length": 90,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/bLURsJv_fKk",
+    "showcaseVideo": "https://youtu.be/Zpil47yn2M8",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
+    ]
+  },
+  {
     "name": "Zodiac (Unnerfed)",
     "player": "nebnoob",
     "levelID": 54441585,
