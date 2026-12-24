@@ -5058,6 +5058,26 @@
     ]
   },
   {
+    "name": "Eclipse (StarLyGMD)",
+    "player": "Kyy",
+    "levelID": 124722258,
+    "date": "2025-09-16",
+    "length": 80,
+    "version": 2.2,
+    "submitter": "Gooba",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/xLm0ClnvCNE",
+    "showcaseVideo": "https://youtu.be/JLY0n8PMkhs",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
+    ]
+  },
+  {
     "name": "Tunnel of Despair",
     "player": "Zoink",
     "levelID": 91351939,
