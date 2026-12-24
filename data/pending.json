@@ -329,6 +329,29 @@
     ]
   },
   {
+    "name": "Amethyst 144hz Mobile 19-38%, 37-54% in a row",
+    "player": "VERTOP",
+    "levelID": 119550490,
+    "date": "2026-11-30",
+    "length": 32,
+    "version": 2.2,
+    "submitter": null,
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/JEjD1v3wAwY",
+    "showcaseVideo": "https://youtu.be/bcxqTbxhOe0",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Consistency",
+      "Rated",
+      "Mobile"
+    ]
+  },
+  {
     "name": "Angelicide 6-59%",
     "player": "Druki",
     "levelID": 120478542,
@@ -489,18 +512,18 @@
     ]
   },
   {
-    "name": "ARE 37%",
+    "name": "ARE 44%",
     "player": "BONN GD",
     "levelID": null,
-    "date": "2026-10-18",
-    "length": 31,
+    "date": "2026-12-02",
+    "length": 42,
     "version": 2.2,
-    "submitter": "NatalieMeow",
+    "submitter": "kittycatiscute",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/UIqCxoEPlUU",
+    "video": "https://youtu.be/aBJftIeN-jU",
     "showcaseVideo": "https://youtu.be/LMsjqNrN17Q",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/999672023f1328b154d8a0dd4746d773b7e8edb6/images/thumbnails/ARE.png",
+    "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
     "tags": [
@@ -974,6 +997,28 @@
     "tags": [
       "Level",
       "Low Hertz",
+      "Rated"
+    ]
+  },
+  },
+  {
+    "name": "CHIL 73%, 95% in a row",
+    "player": "Thelifinof",
+    "levelID": 114281093,
+    "date": "2026-11-30",
+    "length": 127,
+    "version": 2.2,
+    "submitter": "fwoggy",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/x5clPPBzlfg?t=6121",
+    "showcaseVideo": "https://youtu.be/Mi49wryCl0E",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Consistency",
       "Rated"
     ]
   },
@@ -1511,6 +1556,26 @@
     ]
   },
   {
+    "name": "Eclipse (StarLyGMD)",
+    "player": "Kyy",
+    "levelID": 124722258,
+    "date": "2025-09-16",
+    "length": 80,
+    "version": 2.2,
+    "submitter": "Gooba",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/xLm0ClnvCNE",
+    "showcaseVideo": "https://youtu.be/JLY0n8PMkhs",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
+    ]
+  },
+  {
     "name": "Escalator 6 deaths, 99.79% accuracy",
     "player": "teraaa",
     "levelID": null,
@@ -2015,6 +2080,46 @@
     ]
   },
   {
+    "name": "HAUNT (Layout) 25-71%",
+    "player": "Kaza",
+    "levelID": null,
+    "date": "2026-05-14",
+    "length": 25,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/Kaza_GD/status/2054770806513672265",
+    "showcaseVideo": "https://youtu.be/fBUlzl9A2kc",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/0c8c5ffd3e3b657fba9e7f3925aa674f3785a938/images/thumbnails/HAUNT%20(Layout).png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "HAUNT 43%",
+    "player": "Kaza",
+    "levelID": null,
+    "date": "2026-05-14",
+    "length": 26,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/Kaza_GD/status/2054770806513672265",
+    "showcaseVideo": "https://youtu.be/fBUlzl9A2kc",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/0c8c5ffd3e3b657fba9e7f3925aa674f3785a938/images/thumbnails/HAUNT%20(Layout).png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "Heliopolis (Ver. 1) 18%, 21%, 18% x2 in a row",
     "player": "garbag",
     "levelID": 148608820,
@@ -2055,16 +2160,36 @@
     ]
   },
   {
-    "name": "Heliopolis 38-100%",
+    "name": "Heliopolis 16-96%",
     "player": "Zoink",
     "levelID": 136530685,
-    "date": "2026-11-24",
-    "length": 85,
+    "date": "2026-12-07",
+    "length": 110,
     "version": 2.2,
-    "submitter": "fwoggy",
+    "submitter": "SupremeSDB",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/jJvXzSjR4yk?t=1730",
+    "video": "https://youtu.be/xrh-3AVZlKQ?t=1922",
+    "showcaseVideo": "https://youtu.be/ccMJ30WY764",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  }
+  {
+    "name": "Heliopolis 27-100%",
+    "player": "Zoink",
+    "levelID": 136530685,
+    "date": "2026-12-01",
+    "length": 100,
+    "version": 2.2,
+    "submitter": "lunetell",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/2xoxF3F9Eg8?t=9803",
     "showcaseVideo": "https://youtu.be/ccMJ30WY764",
     "thumbnail": null,
     "duplicateOf": null,
@@ -2516,16 +2641,16 @@
     ]
   },
   {
-    "name": "KOCMOC 120hz Mobile 6-83%",
+    "name": "KOCMOC 120hz Mobile 6-92%",
     "player": "Tuhupolko",
     "levelID": 87665224,
-    "date": "2026-11-20",
-    "length": 57,
+    "date": "2026-12-04",
+    "length": 77,
     "version": 2.2,
-    "submitter": "SupremeSDB",
+    "submitter": "BTD JL",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/FB0v27DEnrg",
+    "video": "https://youtu.be/gqBQSaeFl0",
     "showcaseVideo": "https://youtu.be/ulaXL0SdzZk",
     "thumbnail": null,
     "duplicateOf": null,
@@ -2533,7 +2658,6 @@
     "tags": [
       "Level",
       "Low Hertz",
-      "Progress",
       "Rated",
       "Mobile"
     ]
@@ -2690,6 +2814,26 @@
     ]
   },
   {
+    "name": "LimeWire 40-95%",
+    "player": "finley",
+    "levelID": null,
+    "date": "2026-07-15",
+    "length": 31,
+    "version": 2.2,
+    "submitter": "whyamheret_t",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://x.com/iamfinleyy/status/2077143799231324309?s=20",
+    "showcaseVideo": "https://youtu.be/CN18I01OzWQ",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/2d9b008ab708bb1286cbb69c85bb6bf62890fa07/images/thumbnails/LimeWire.png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },  
+  {
     "name": "LimeWire 58-100%",
     "player": "finley",
     "levelID": null,
@@ -2830,6 +2974,26 @@
     ]
   },
   {
+    "name": "Moonshell (Buffed)",
+    "player": "Silk",
+    "levelID": 152271484,
+    "date": "2026-12-02",
+    "length": 30,
+    "version": 2.2,
+    "submitter": "gringleman",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/78HiLSV0h_E",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
+    ]
+  },
+  {
     "name": "Moonshell",
     "player": "Silk",
     "levelID": 152271484,
@@ -2840,7 +3004,7 @@
     "estimateLower": null,
     "estimateUpper": null,
     "video": "https://youtu.be/PTxRNnAxGys",
-    "showcaseVideo": null,
+    "showcaseVideo": "https://youtu.be/9Tpox-TxJCU",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
@@ -3097,16 +3261,16 @@
     ]
   },
   {
-    "name": "PigStep 72%",
+    "name": "PigStep 74%",
     "player": "Krowsong",
     "levelID": 104984889,
-    "date": "2026-10-30",
-    "length": 98,
+    "date": "2026-12-02",
+    "length": 106,
     "version": 2.2,
-    "submitter": "anaphflora",
+    "submitter": "Statera",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/mynFJNQH8VE",
+    "video": "https://youtu.be/=2t7-eH8hGuo",
     "showcaseVideo": "https://youtu.be/15wb7RLledU",
     "thumbnail": null,
     "duplicateOf": null,
@@ -3258,26 +3422,6 @@
     "tags": [
       "Level",
       "Progress"
-    ]
-  },
-  {
-    "name": "RIVEREVER 186%",
-    "player": "privarskii",
-    "levelID": 109889043,
-    "date": "2026-11-03",
-    "length": 84,
-    "version": 2.2,
-    "submitter": "TYATAPKA",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/rG1yfQ9jQK4",
-    "showcaseVideo": "https://youtu.be/fBM8NH4_BFs",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Consistency"
     ]
   },
   {
@@ -3641,6 +3785,26 @@
     "tags": [
       "Challenge",
       "Verified"
+    ]
+  },
+  {
+    "name": "Sevvend Clubstar 69%",
+    "player": "kirce",
+    "levelID": null,
+    "date": "2026-12-04",
+    "length": 66,
+    "version": 2.2,
+    "submitter": "QwidziT",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/WTMToYRPes",
+    "showcaseVideo": "https://youtu.be/H-Iz9T2vm9o",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
     ]
   },
   {
@@ -4691,7 +4855,7 @@
     ]
   },
   {
-    "name": "Ultra RealistiK 39%",
+    "name": "Ultra RealistiK (Sep. 2026) 39%",
     "player": "marleywave",
     "levelID": 143357580,
     "date": "2026-09-28",
@@ -4711,7 +4875,7 @@
     ]
   },
   {
-    "name": "Ultra RealistiK 33-56%",
+    "name": "Ultra RealistiK (Oct. 2026) 33-56%",
     "player": "marleywave",
     "levelID": 143357580,
     "date": "2026-10-01",
@@ -4731,7 +4895,7 @@
     ]
   },
   {
-    "name": "Ultra RealistiK 40-100%",
+    "name": "Ultra RealistiK (Oct. 2026) 40-100%",
     "player": "marleywave",
     "levelID": 143357580,
     "date": "2026-10-04",
@@ -4741,6 +4905,26 @@
     "estimateLower": null,
     "estimateUpper": null,
     "video": "https://youtu.be/GtptgKVvz0w",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Ultra RealistiK 43%-65%",
+    "player": "marleywave",
+    "levelID": 143357580,
+    "date": "2026-12-04",
+    "length": 10,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/=hcjzqGeh60A",
     "showcaseVideo": null,
     "thumbnail": null,
     "duplicateOf": null,
@@ -4788,6 +4972,28 @@
     "tags": [
       "Level",
       "Progress"
+    ]
+  },
+  {
+    "name": "Voltage 120hz Mobile 36-100%",
+    "player": "1qawsz",
+    "levelID": 131599104,
+    "date": "2026-04-06",
+    "length": 41,
+    "version": 2.2,
+    "submitter": "whyamheret_t",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/SwY_e3YyWhg",
+    "showcaseVideo": "https://youtu.be/o0gDmTb5HYo",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Low Hertz",
+      "Rated",
+      "Mobile"
     ]
   },
   {
