@@ -5767,6 +5767,155 @@
     ]
   },
   {
+    "name": "Subterminal Point",
+    "player": "PoCle",
+    "levelID": 113599729,
+    "date": "2024-12-29",
+    "length": 69,
+    "version": 2.2,
+    "submitter": "kyle1saurus",
+    "video": "https://youtu.be/h2wmRMgACH4",
+    "showcaseVideo": "https://youtu.be/TwPQH9N8X_k",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Rated"
+    ]
+  },
+  {
+    "name": "like if you camt bea 92%",
+    "player": "Llqne",
+    "levelID": null,
+    "date": "2024-05-03",
+    "length": 18,
+    "version": 2.1,
+    "submitter": "kyle1saurus",
+    "video": "https://youtu.be/SkQl-UkQkVQ",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Acheron (Wolvez) 96%",
+    "player": "Wolvez",
+    "levelID": 79312442,
+    "date": "2022-04-09",
+    "length": 67,
+    "version": 2.1,
+    "submitter": "kyle1saurus",
+    "video": "https://youtu.be/Hjmtt7q5boA",
+    "showcaseVideo": "https://youtu.be/UBSOSqO-fmU",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Angelicide (Kaza) 22-52%",
+    "player": "Kaza",
+    "levelID": null,
+    "date": "2026-01-22",
+    "length": 27,
+    "version": 2.2,
+    "submitter": "raine",
+    "video": "https://youtu.be/idWQCCRfgzY",
+    "showcaseVideo": "https://youtu.be/5oDT2yq8ERo",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/main/images/thumbnails/Angelicide%20(Kaza).png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress",
+      "Tentative"
+    ]
+  },
+  {
+    "name": "Flamewall (OneAlphaHelix) 60%",
+    "player": "OneAlphaHelix",
+    "levelID": null,
+    "date": "2023-12-22",
+    "length": 253,
+    "version": 2.1,
+    "submitter": "kyle1saurus",
+    "video": "https://youtu.be/c1qBa3JfeVQ",
+    "showcaseVideo": "https://youtu.be/ZpPm8WhG6zI",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/refs/heads/main/images/thumbnails/Flamewall%20(OneAlphaHelix).png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Heat Stroke 59-96%",
+    "player": "serpentical",
+    "levelID": 113989022,
+    "date": "2025-09-25",
+    "length": 45,
+    "version": 2.2,
+    "submitter": "Excryst",
+    "video": "https://youtu.be/-cz3aXm1c6Q?t=6649",
+    "showcaseVideo": "https://youtu.be/MAeaU8Z3E68",
+    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/refs/heads/main/images/thumbnails/Heat%20Stroke.png",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Silent Circles 27-54%",
+    "player": "PaperGuy",
+    "levelID": 12169905,
+    "date": "2026-09-10",
+    "length": 24,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/JbWd8xY03JE?t=5642",
+    "showcaseVideo": "https://youtu.be/gJlP-V1DCfo",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
+    "name": "Silent Circles (Snailboy1234) 27-53%",
+    "player": "Thebacon_gamer",
+    "levelID": 94763739,
+    "date": "2026-05-19",
+    "length": 14,
+    "version": 2.2,
+    "submitter": "stax",
+    "video": "https://youtu.be/02CjrfNq8FQ",
+    "showcaseVideo": null,
+    "thumbnail": null,
+    "duplicateOf": "Silent Circles 27-54%",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress",
+      "Variant"
+    ]
+  },
+  {
     "name": "RIVEREVER",
     "player": "Yanlici",
     "levelID": 109889043,
@@ -6104,155 +6253,6 @@
     "tags": [
       "Level",
       "Progress"
-    ]
-  },
-  {
-    "name": "like if you camt bea 92%",
-    "player": "Llqne",
-    "levelID": null,
-    "date": "2024-05-03",
-    "length": 18,
-    "version": 2.1,
-    "submitter": "kyle1saurus",
-    "video": "https://youtu.be/SkQl-UkQkVQ",
-    "showcaseVideo": null,
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Challenge",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Acheron (Wolvez) 96%",
-    "player": "Wolvez",
-    "levelID": 79312442,
-    "date": "2022-04-09",
-    "length": 67,
-    "version": 2.1,
-    "submitter": "kyle1saurus",
-    "video": "https://youtu.be/Hjmtt7q5boA",
-    "showcaseVideo": "https://youtu.be/UBSOSqO-fmU",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Angelicide (Kaza) 22-52%",
-    "player": "Kaza",
-    "levelID": null,
-    "date": "2026-01-22",
-    "length": 27,
-    "version": 2.2,
-    "submitter": "raine",
-    "video": "https://youtu.be/idWQCCRfgzY",
-    "showcaseVideo": "https://youtu.be/5oDT2yq8ERo",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/main/images/thumbnails/Angelicide%20(Kaza).png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress",
-      "Tentative"
-    ]
-  },
-  {
-    "name": "Flamewall (OneAlphaHelix) 60%",
-    "player": "OneAlphaHelix",
-    "levelID": null,
-    "date": "2023-12-22",
-    "length": 253,
-    "version": 2.1,
-    "submitter": "kyle1saurus",
-    "video": "https://youtu.be/c1qBa3JfeVQ",
-    "showcaseVideo": "https://youtu.be/ZpPm8WhG6zI",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/refs/heads/main/images/thumbnails/Flamewall%20(OneAlphaHelix).png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Heat Stroke 59-96%",
-    "player": "serpentical",
-    "levelID": 113989022,
-    "date": "2025-09-25",
-    "length": 45,
-    "version": 2.2,
-    "submitter": "Excryst",
-    "video": "https://youtu.be/-cz3aXm1c6Q?t=6649",
-    "showcaseVideo": "https://youtu.be/MAeaU8Z3E68",
-    "thumbnail": "https://raw.githubusercontent.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/refs/heads/main/images/thumbnails/Heat%20Stroke.png",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Silent Circles 27-54%",
-    "player": "PaperGuy",
-    "levelID": 12169905,
-    "date": "2026-09-10",
-    "length": 24,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/JbWd8xY03JE?t=5642",
-    "showcaseVideo": "https://youtu.be/gJlP-V1DCfo",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Silent Circles (Snailboy1234) 27-53%",
-    "player": "Thebacon_gamer",
-    "levelID": 94763739,
-    "date": "2026-05-19",
-    "length": 14,
-    "version": 2.2,
-    "submitter": "stax",
-    "video": "https://youtu.be/02CjrfNq8FQ",
-    "showcaseVideo": null,
-    "thumbnail": null,
-    "duplicateOf": "Silent Circles 27-54%",
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress",
-      "Variant"
-    ]
-  },
-  {
-    "name": "Subterminal Point",
-    "player": "PoCle",
-    "levelID": 113599729,
-    "date": "2024-12-29",
-    "length": 69,
-    "version": 2.2,
-    "submitter": "kyle1saurus",
-    "video": "https://youtu.be/h2wmRMgACH4",
-    "showcaseVideo": "https://youtu.be/TwPQH9N8X_k",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified",
-      "Rated"
     ]
   },
   {
