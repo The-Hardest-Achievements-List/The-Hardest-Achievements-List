@@ -40,27 +40,6 @@
     ]
   },
   {
-    "name": "Sweeping Demon 2 64%, 72% in a row",
-    "player": "Taiago",
-    "levelID": null,
-    "date": "2026-10-02",
-    "length": 105,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/Rj_UVWPf0J4?t=3929",
-    "showcaseVideo": "https://youtu.be/IKQwBwYEoqE",
-    "thumbnail": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/Sweeping%20Demon%202.png?raw=true",
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Consistency",
-      "Tentative"
-    ]
-  },
-  {
     "name": "Heliopolis (Ver. 2) 85%",
     "player": "Zoink",
     "levelID": 136530685,
@@ -78,6 +57,27 @@
     "tags": [
       "Level",
       "Progress",
+      "Tentative"
+    ]
+  },
+  {
+    "name": "Sweeping Demon 2 64%, 72% in a row",
+    "player": "Taiago",
+    "levelID": null,
+    "date": "2026-10-02",
+    "length": 105,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/Rj_UVWPf0J4?t=3929",
+    "showcaseVideo": "https://youtu.be/IKQwBwYEoqE",
+    "thumbnail": "https://github.com/The-Hardest-Achievements-List/The-Hardest-Achievements-List/blob/main/images/thumbnails/Sweeping%20Demon%202.png?raw=true",
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Consistency",
       "Tentative"
     ]
   },
