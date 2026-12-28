@@ -4687,6 +4687,26 @@
     ]
   },
   {
+    "name": "voicesinmyhead",
+    "player": "kloone",
+    "levelID": 151855184,
+    "date": "2026-11-06",
+    "length": 140,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/hF7CrUV-Jvo?t=154",
+    "showcaseVideo": "https://youtu.be/03TOVP5cqBU",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified"
+    ]
+  },
+  {
     "name": "OUROBOROS (Old) 27-100%",
     "player": "-",
     "levelID": null,
@@ -5147,26 +5167,6 @@
     "estimateUpper": null,
     "video": "https://youtu.be/wHZ_WQlsKtA",
     "showcaseVideo": "https://youtu.be/WN1kVJS5EIo",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Verified"
-    ]
-  },
-  {
-    "name": "voicesinmyhead",
-    "player": "kloone",
-    "levelID": 151855184,
-    "date": "2026-11-06",
-    "length": 140,
-    "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/hF7CrUV-Jvo?t=154",
-    "showcaseVideo": "https://youtu.be/03TOVP5cqBU",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
