@@ -1737,6 +1737,90 @@
     ]
   },
   {
+    "name": "WarCora",
+    "player": "seregiusz",
+    "levelID": 89189775,
+    "date": "2026-12-27",
+    "length": 58,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/dIYyhFT3MxY",
+    "showcaseVideo": "https://youtu.be/B3bQMvpiMtw",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Verified",
+      "Tentative"
+    ]
+  },
+  {
+    "name": "warcora (Old) 11-88%",
+    "player": "seregiusz",
+    "levelID": 68898570,
+    "date": "2026-10-23",
+    "length": 47,
+    "version": 2.2,
+    "submitter": "raine",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/TsKGEO5KoXk",
+    "showcaseVideo": "https://youtu.be/MYdkpRubAEk",
+    "thumbnail": null,
+    "duplicateOf": "WarCora",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress",
+      "Variant"
+    ]
+  },
+  {
+    "name": "warcora (Old) 37-100%",
+    "player": "seregiusz",
+    "levelID": 68898570,
+    "date": "2026-10-03",
+    "length": 35,
+    "version": 2.2,
+    "submitter": "zSayorii",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/KngGdQA5Eq8?t=56",
+    "showcaseVideo": "https://youtu.be/MYdkpRubAEk",
+    "thumbnail": null,
+    "duplicateOf": "WarCora",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress",
+      "Variant"
+    ]
+  },
+  {
+    "name": "warcora (Old) 48%",
+    "player": "seregiusz",
+    "levelID": 68898570,
+    "date": "2026-10-03",
+    "length": 27,
+    "version": 2.2,
+    "submitter": "zSayorii",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/KngGdQA5Eq8",
+    "showcaseVideo": "https://youtu.be/MYdkpRubAEk",
+    "thumbnail": null,
+    "duplicateOf": "WarCora",
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress",
+      "Variant"
+    ]
+  },
+  {
     "name": "SARY NEVER CLEAR (Optic Sunflow, Anro)",
     "player": "Anro",
     "levelID": 150967946,
