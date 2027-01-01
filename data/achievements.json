@@ -2385,6 +2385,26 @@
     ]
   },
   {
+    "name": "Eternal Night 34-100%,
+    "player": "Al3xTT",
+    "levelID": 73011766,
+    "date": "2026-12-31",
+    "length": 60,
+    "version": 2.2,
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/QTw5_JbCKjg?t=60",
+    "showcaseVideo": "https://youtu.be/zj6dKBpQZg8",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Progress"
+    ]
+  },
+  {
     "name": "Every End",
     "player": "HamiltonHqmy",
     "levelID": 116174063,
@@ -2400,67 +2420,7 @@
     "tags": [
       "Level",
       "Verified",
-      "Rated"
-    ]
-  },
-  {
-    "name": "Eternal Night 34-100% 1 death, 99.91% accuracy",
-    "player": "Al3xTT",
-    "levelID": 73011766,
-    "date": "2026-12-27",
-    "length": 58,
-    "version": 2.2,
-    "submitter": "anaphflora",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/lFmy0RPmEA0",
-    "showcaseVideo": "https://youtu.be/zj6dKBpQZg8",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Noclip"
-    ]
-  },
-  {
-    "name": "Eternal Night 35-95%",
-    "player": "Al3xTT",
-    "levelID": 73011766,
-    "date": "2026-11-28",
-    "length": 55,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/6IMZkNKNdPQ",
-    "showcaseVideo": "https://youtu.be/zj6dKBpQZg8",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
-    "name": "Eternal Night 38-100%",
-    "player": "Mizukii",
-    "levelID": 73011766,
-    "date": "2026-06-04",
-    "length": 59,
-    "version": 2.2,
-    "submitter": "QwidziT",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/cD3o9bOf_0w",
-    "showcaseVideo": "https://youtu.be/zj6dKBpQZg8",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
+      "Rated",
     ]
   },
   {
@@ -2482,7 +2442,8 @@
       "Level",
       "Consistency",
       "Rated",
-      "Tentative"
+      "Tentative",
+      "Pending Removal"
     ]
   },
   {
