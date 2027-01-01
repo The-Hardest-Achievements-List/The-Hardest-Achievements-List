@@ -2139,26 +2139,6 @@
     ]
   },
   {
-    "name": "Heliopolis 16-96%",
-    "player": "Zoink",
-    "levelID": 136530685,
-    "date": "2026-12-07",
-    "length": 110,
-    "version": 2.2,
-    "submitter": "SupremeSDB",
-    "estimateLower": null,
-    "estimateUpper": null,
-    "video": "https://youtu.be/xrh-3AVZlKQ?t=1922",
-    "showcaseVideo": "https://youtu.be/ccMJ30WY764",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Progress"
-    ]
-  },
-  {
     "name": "Heliopolis 27-100%",
     "player": "Zoink",
     "levelID": 136530685,
