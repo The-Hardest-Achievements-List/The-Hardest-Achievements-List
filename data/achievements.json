@@ -159,43 +159,23 @@
     ]
   },
   {
-    "name": "Society 67%, 61-100%, (1% x2), 100% in a row",
-    "player": "wPopoff",
-    "levelID": 127323087,
-    "date": "2026-06-21",
-    "length": 281,
+    "name": "Heliopolis 16-96%",
+    "player": "Zoink",
+    "levelID": 136530685,
+    "date": "2026-12-07",
+    "length": 110,
     "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "video": "https://youtu.be/0xQia-RHC0E?t=5973",
-    "showcaseVideo": "https://youtu.be/NykJS4DCSI0",
+    "submitter": "SupremeSDB",
+    "estimateLower": null,
+    "estimateUpper": null,
+    "video": "https://youtu.be/xrh-3AVZlKQ?t=1922",
+    "showcaseVideo": "https://youtu.be/ccMJ30WY764",
     "thumbnail": null,
     "duplicateOf": null,
     "notes": null,
     "tags": [
       "Level",
-      "Consistency",
-      "Rated",
-      "Tentative"
-    ]
-  },
-  {
-    "name": "Thinking Space II 85%, (5%, 3%), 86% in a row",
-    "player": "wPopoff",
-    "levelID": 119544028,
-    "date": "2025-10-29",
-    "length": 127,
-    "version": 2.2,
-    "submitter": "Exiled_Shade",
-    "video": "https://youtu.be/2UhP7ifPbTE",
-    "showcaseVideo": "https://youtu.be/JxiR1tGlc0M",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Level",
-      "Consistency",
-      "Rated",
-      "Tentative"
+      "Progress"
     ]
   },
   {
@@ -270,6 +250,26 @@
     "tags": [
       "Level",
       "Progress",
+      "Tentative"
+    ]
+  },
+  {
+    "name": "Thinking Space II 46-100% x2 in a row",
+    "player": "Doggie",
+    "levelID": 119544028,
+    "date": "2026-12-31",
+    "length": 64,
+    "version": 2.2,
+    "submitter": "watty",
+    "video": "https://youtu.be/JZ1g9ofzU30",
+    "showcaseVideo": "https://youtu.be/JxiR1tGlc0M",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Level",
+      "Consistency",
+      "Rated",
       "Tentative"
     ]
   },
@@ -2320,16 +2320,16 @@
     ]
   },
   {
-    "name": "Eternal Night 35-100% 1 death, 99.99% accuracy",
+    "name": "Eternal Night 34-100% 1 death, 99.91% accuracy",
     "player": "Al3xTT",
     "levelID": 73011766,
-    "date": "2026-11-30",
-    "length": 57,
+    "date": "2026-12-27",
+    "length": 58,
     "version": 2.2,
-    "submitter": "SupremeSDB",
+    "submitter": "anaphflora",
     "estimateLower": null,
     "estimateUpper": null,
-    "video": "https://youtu.be/zj6dKBpQZg8",
+    "video": "https://youtu.be/lFmy0RPmEA0",
     "showcaseVideo": "https://youtu.be/zj6dKBpQZg8",
     "thumbnail": null,
     "duplicateOf": null,
