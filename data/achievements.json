@@ -2420,7 +2420,7 @@
     "tags": [
       "Level",
       "Verified",
-      "Rated",
+      "Rated"
     ]
   },
   {
@@ -8580,24 +8580,6 @@
       "Challenge",
       "Verified",
       "Variant"
-    ]
-  },
-  {
-    "name": "ET3RN4L TORM3NT",
-    "player": "Violet",
-    "levelID": 140241137,
-    "date": "2025-02-11",
-    "length": 27,
-    "version": 2.2,
-    "submitter": "kyle1saurus",
-    "video": "https://youtu.be/4XwmUXLjJWQ",
-    "showcaseVideo": "https://youtu.be/DqT9uV2r5YI",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Challenge",
-      "Verified"
     ]
   },
   {
