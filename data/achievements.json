@@ -6393,6 +6393,24 @@
     ]
   },
   {
+    "name": "Forgotten Maiden",
+    "player": "sydno",
+    "levelID": 130217575,
+    "date": "2025-12-27",
+    "length": 17,
+    "version": 2.2,
+    "submitter": "TYATYAPKA",
+    "video": "https://youtu.be/iulSolHQcw0",
+    "showcaseVideo": "https://youtu.be/rBrNKND3gvo",
+    "thumbnail": null,
+    "duplicateOf": null,
+    "notes": null,
+    "tags": [
+      "Challenge",
+      "Verified"
+    ]
+  },
+  {
     "name": "VSC superbuff 3 deaths, 99.87% accuracy",
     "player": "JACKSONAMORE",
     "levelID": 74130902,
@@ -6672,24 +6690,6 @@
       "Challenge",
       "Low Hertz",
       "Progress"
-    ]
-  },
-  {
-    "name": "Forgotten Maiden",
-    "player": "sydno",
-    "levelID": 130217575,
-    "date": "2025-12-27",
-    "length": 17,
-    "version": 2.2,
-    "submitter": "TYATYAPKA",
-    "video": "https://youtu.be/iulSolHQcw0",
-    "showcaseVideo": "https://youtu.be/rBrNKND3gvo",
-    "thumbnail": null,
-    "duplicateOf": null,
-    "notes": null,
-    "tags": [
-      "Challenge",
-      "Verified"
     ]
   },
   {
